@@ -1,0 +1,24 @@
+{
+  "brand": "LEA Professional",
+  "product": "Network Connect",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Managed device driver for the LEA Professional Network Connect series amplifiers. Pick 2, 4 or 8 channels with the Channels selector; once connected, the driver uses the amplifier's own channel count.",
+  "category": "Amplification",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [
+    "702",
+    "354",
+    "168"
+  ],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-01",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

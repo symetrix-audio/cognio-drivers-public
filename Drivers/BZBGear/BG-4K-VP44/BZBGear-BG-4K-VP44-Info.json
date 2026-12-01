@@ -13,8 +13,6 @@
       "version": "1.0.1",
       "date": "2026-11-17",
       "notes": [
-        "New standard panel: BZBGear header, stock Cognio controls.",
-        "Connect Offline replaces the Connect, Disconnect and AutoConnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
         "Connected lights only after the switcher accepts the login, a switcher that stops answering is dropped and retried, and Reboot is sent once and then reconnects."
       ]
     },

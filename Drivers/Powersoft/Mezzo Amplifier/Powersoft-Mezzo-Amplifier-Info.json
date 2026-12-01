@@ -13,8 +13,6 @@
       "version": "1.0.1",
       "date": "2026-11-17",
       "notes": [
-        "New standard panel: Powersoft header, stock Cognio controls; the Connections, Inputs and Outputs tabs are now one page.",
-        "Script Names now follow the standard: Control IP is IPAddress and Flash Unit is Identify. Connect Offline works as before.",
         "The IP address is checked before connecting."
       ]
     },

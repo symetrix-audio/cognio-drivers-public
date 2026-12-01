@@ -13,8 +13,6 @@
       "version": "1.0.1",
       "date": "2026-11-17",
       "notes": [
-        "New standard panel: Renkus-Heinz header, stock Cognio controls.",
-        "Online the driver always connects; offline (designing in Cognio) it only talks to the speaker while Connect Offline is on.",
         "Connected lights only after the speaker answers; a speaker that misses two replies is dropped and retried. The Aux 2 serial number field no longer shows the master MAC address."
       ]
     },

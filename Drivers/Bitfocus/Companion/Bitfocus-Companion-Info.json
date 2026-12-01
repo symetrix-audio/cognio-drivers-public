@@ -1,7 +1,7 @@
 {
   "brand": "Bitfocus",
   "product": "Companion",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minVersion": "1.0.1",
   "description": "Managed device driver for the Bitfocus Companion.",
   "category": "Control",
@@ -10,11 +10,17 @@
   "otherSupportedProducts": [],
   "releaseNotes": [
     {
+      "version": "1.0.2",
+      "date": "2026-12-01",
+      "notes": [
+        "Button presses use Companion's current HTTP API (POST /api/location/page/row/column/press); the old /press/bank URL is gone in newer Companion.",
+        "Pages 10, 20, 30 and so on now press buttons on the right page; before, those page numbers were sent empty."
+      ]
+    },
+    {
       "version": "1.0.1",
       "date": "2026-11-17",
       "notes": [
-        "New standard control panel, with numbered buttons.",
-        "Connect Offline follows the standard: online the driver always talks to Companion, offline only while it is on.",
         "Connected lights only when Companion answers; a Companion that stops answering is dropped and retried."
       ]
     },

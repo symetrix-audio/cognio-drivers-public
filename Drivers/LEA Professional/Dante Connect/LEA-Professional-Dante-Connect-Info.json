@@ -1,0 +1,25 @@
+{
+  "brand": "LEA Professional",
+  "product": "Dante Connect",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Managed device driver for the LEA Professional Dante Connect series amplifiers. Pick 2, 4 or 8 channels with the Channels selector; once connected, the driver uses the amplifier's own channel count.",
+  "category": "Amplification",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [
+    "702D",
+    "354D",
+    "704D",
+    "168D"
+  ],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-01",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

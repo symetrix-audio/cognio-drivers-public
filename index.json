@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-20T20:09:14.312Z",
-  "sourceCommit": "4e4a6fc94160e3a705d216950b4a51f0d953080f",
-  "count": 25,
+  "generatedAt": "2026-12-01T18:23:30.789Z",
+  "sourceCommit": "7f3e11e257472cd4e213775c10cfe20323d46675",
+  "count": 28,
   "drivers": [
     {
       "brand": "AREC",
@@ -18,8 +18,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: AREC header, stock Cognio controls.",
-            "Connect Offline replaces the Connect button: online the driver always connects (and reconnects); offline it connects only while Connect Offline is on.",
             "Connected lights only after the Media Station answers, and a station that stops answering is dropped and retried."
           ]
         },
@@ -54,8 +52,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard control panel.",
-            "Added Connect Offline: online the driver always talks to the DDM server, offline only while Connect Offline is on.",
             "Added a Connected light that shows only while the server answers; a server that stops answering is dropped and retried."
           ]
         },
@@ -137,8 +133,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: BirdDog header with a Connected light, stock Cognio controls.",
-            "Connect Offline replaces the Connect button: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only while the device answers, a device that stops answering is dropped and retried, and the link is dropped during a reboot."
           ]
         },
@@ -161,20 +155,26 @@
     {
       "brand": "Bitfocus",
       "product": "Companion",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minVersion": "1.0.1",
       "description": "Managed device driver for the Bitfocus Companion.",
       "category": "Control",
-      "tested": "untested",
+      "tested": "hardware",
       "author": "symetrix",
       "otherSupportedProducts": [],
       "releaseNotes": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-01",
+          "notes": [
+            "Button presses use Companion's current HTTP API (POST /api/location/page/row/column/press); the old /press/bank URL is gone in newer Companion.",
+            "Pages 10, 20, 30 and so on now press buttons on the right page; before, those page numbers were sent empty."
+          ]
+        },
+        {
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard control panel, with numbered buttons.",
-            "Connect Offline follows the standard: online the driver always talks to Companion, offline only while it is on.",
             "Connected lights only when Companion answers; a Companion that stops answering is dropped and retried."
           ]
         },
@@ -209,8 +209,7 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Bolin header, stock Cognio controls; the zoom + and - buttons now match what they do.",
-            "Connect Offline replaces the Connect and Disconnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
+            "The zoom + and - buttons now match what they do.",
             "Connected lights only after the camera answers, and a camera that stops answering is dropped and retried."
           ]
         },
@@ -245,8 +244,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: BZBGear header, stock Cognio controls.",
-            "Connect Offline replaces the Connect, Disconnect and AutoConnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only after the switcher accepts the login, a switcher that stops answering is dropped and retried, and Reboot is sent once and then reconnects."
           ]
         },
@@ -281,8 +278,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: BZBGear header, stock Cognio controls.",
-            "New Connect Offline button: online the driver always talks to the camera; offline it does only while Connect Offline is on.",
             "New Connected light: it lights only while the camera answers, and commands wait until it does."
           ]
         },
@@ -317,8 +312,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Datavideo header, stock Cognio controls.",
-            "Connect Offline replaces the Autoconnect, Connect and Disconnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only after the camera answers, and a camera that stops answering is dropped and retried."
           ]
         },
@@ -353,8 +346,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Datavideo header, stock Cognio controls.",
-            "Connect Offline replaces the Autoconnect, Connect and Disconnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only after the camera answers, and a camera that stops answering is dropped and retried.",
             "Now has its own driver ID, so it can be imported alongside the Datavideo PTZ Camera driver. In 1.0.0 the two shared an ID, and importing one replaced the other in the Cognio device library. If you imported both, re-import this driver, then re-import Datavideo PTZ Camera if it is missing."
           ]
@@ -390,8 +381,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Epson header, stock Cognio controls.",
-            "Connect Offline replaces the Connect, Disconnect and Auto-Connect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only after the projector answers, and a projector that stops answering is dropped and retried."
           ]
         },
@@ -426,9 +415,7 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Genelec header, stock Cognio controls.",
-            "Connect Offline replaces Autoconnect: online the driver always connects; offline it connects only while Connect Offline is on.",
-            "Connected lights when the speaker answers and goes off after two missed replies. Blink is now Identify."
+            "Connected lights when the speaker answers and goes off after two missed replies."
           ]
         },
         {
@@ -462,8 +449,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Global Cache header, stock Cognio controls.",
-            "Connect Offline replaces the Connect button: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected (was Online) lights only after the unit answers, relay states are sent once it does, and a unit that stops answering is dropped and retried."
           ]
         },
@@ -486,7 +471,7 @@
     {
       "brand": "Inogeni",
       "product": "CAM Series",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minVersion": "1.1.1",
       "description": "Managed device driver for Inogeni CAM Series HDMI/USB camera selectors, routing between USB 1, USB 2, HDMI, and test pattern.",
       "category": "Cameras",
@@ -495,11 +480,16 @@
       "otherSupportedProducts": [],
       "releaseNotes": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-01",
+          "notes": [
+            "Removed credentials that were built into the script. The driver no longer sends a fixed login token; if your camera needs one, add a text field with the Script Name \"API Token\" and enter it there."
+          ]
+        },
+        {
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Inogeni header, stock Cognio controls.",
-            "Connect Offline replaces the Connect, Disconnect and Auto Connect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
             "The driver now uses the IP address typed on the panel, Connected lights only after the camera answers, and a camera that stops answering is dropped and retried. The Standby button now sends the camera's allow-standby setting."
           ]
         },
@@ -534,8 +524,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Lab Gruppen header, stock Cognio controls.",
-            "Connect Offline replaces the Auto Connect button: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only after the amplifier answers, and an amplifier that stops answering is dropped and retried. Changing the IP address now reconnects without reloading."
           ]
         },
@@ -556,9 +544,72 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Lab Gruppen/Lab Gruppen.png"
     },
     {
+      "brand": "LEA Professional",
+      "product": "Dante Connect",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Managed device driver for the LEA Professional Dante Connect series amplifiers. Pick 2, 4 or 8 channels with the Channels selector; once connected, the driver uses the amplifier's own channel count.",
+      "category": "Amplification",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [
+        "702D",
+        "354D",
+        "704D",
+        "168D"
+      ],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/LEA Professional/Dante Connect/LEA-Professional-Dante-Connect.cogdriver",
+      "infoPath": "Drivers/LEA Professional/Dante Connect/LEA-Professional-Dante-Connect-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/Dante Connect/LEA-Professional-Dante-Connect.cogdriver",
+      "screenshotPath": "Drivers/LEA Professional/Dante Connect/LEA-Professional-Dante-Connect.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/Dante Connect/LEA-Professional-Dante-Connect.png",
+      "brandLogoPath": "Drivers/LEA Professional/LEA Professional.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/LEA Professional.png"
+    },
+    {
+      "brand": "LEA Professional",
+      "product": "Network Connect",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Managed device driver for the LEA Professional Network Connect series amplifiers. Pick 2, 4 or 8 channels with the Channels selector; once connected, the driver uses the amplifier's own channel count.",
+      "category": "Amplification",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [
+        "702",
+        "354",
+        "168"
+      ],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/LEA Professional/Network Connect/LEA-Professional-Network-Connect.cogdriver",
+      "infoPath": "Drivers/LEA Professional/Network Connect/LEA-Professional-Network-Connect-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/Network Connect/LEA-Professional-Network-Connect.cogdriver",
+      "screenshotPath": "Drivers/LEA Professional/Network Connect/LEA-Professional-Network-Connect.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/Network Connect/LEA-Professional-Network-Connect.png",
+      "brandLogoPath": "Drivers/LEA Professional/LEA Professional.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/LEA Professional.png"
+    },
+    {
       "brand": "NETIO",
       "product": "PDU",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minVersion": "1.0.1",
       "description": "Managed device driver for the NETIO PDU.",
       "category": "Power",
@@ -576,11 +627,16 @@
       ],
       "releaseNotes": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-01",
+          "notes": [
+            "The driver no longer writes the login (Username and Password) to the debug log, and its other log messages are off unless debugging is turned on."
+          ]
+        },
+        {
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: NETIO header, stock Cognio controls, outputs and metering laid out as tables.",
-            "Connect Offline replaces the Connect, Disconnect and Auto-Connect buttons: online the driver always polls the PDU; offline it polls only while Connect Offline is on.",
             "Connected lights only while the PDU answers its status poll; outputs and names are sent only while it is lit, and the totals readouts now show the PDU totals."
           ]
         },
@@ -615,8 +671,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Netvio header, stock Cognio controls, routing laid out as aligned grids.",
-            "Connect Offline replaces the Connect, Disconnect and Autoconnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only after the matrix accepts the login, and a matrix that stops answering is dropped and retried."
           ]
         },
@@ -651,8 +705,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: PJLink header, stock Cognio controls.",
-            "Connect Offline replaces the Connect, Disconnect and Auto-Connect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only after the projector answers, and a projector that stops answering is dropped and retried."
           ]
         },
@@ -685,8 +737,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Powersoft header, stock Cognio controls; the Connections, Inputs and Outputs tabs are now one page.",
-            "Script Names now follow the standard: Control IP is IPAddress and Flash Unit is Identify. Connect Offline works as before.",
             "The IP address is checked before connecting."
           ]
         },
@@ -722,8 +772,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Renkus-Heinz header, stock Cognio controls.",
-            "Online the driver always connects; offline (designing in Cognio) it only talks to the speaker while Connect Offline is on.",
             "Connected lights only after the speaker answers; a speaker that misses two replies is dropped and retried. The Aux 2 serial number field no longer shows the master MAC address."
           ]
         },
@@ -758,8 +806,7 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Sennheiser header, stock Cognio controls; Identify is back on the panel.",
-            "Connect Offline replaces the Autoconnect, Connect and Disconnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
+            "Identify is back on the panel.",
             "Connected lights only after the receiver answers, and a receiver that stops answering is dropped and retried."
           ]
         },
@@ -794,8 +841,6 @@
           "version": "1.0.1",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Sennheiser header, stock Cognio controls.",
-            "Connect Offline replaces the Autoconnect button: online the driver always connects; offline it connects only while Connect Offline is on.",
             "Connected lights only while the microphone answers; a microphone that stops answering is dropped and retried."
           ]
         },
@@ -857,7 +902,6 @@
           "version": "1.0.2",
           "date": "2026-11-17",
           "notes": [
-            "New standard panel: Shure header, stock Cognio controls.",
             "Connect Offline replaces the Connect button: online the driver always connects; offline it connects only while Connect Offline is on. Flash is now Identify.",
             "Connected lights only after the receiver answers, and a receiver that stops answering is dropped and retried."
           ]
@@ -866,9 +910,7 @@
           "version": "1.0.1",
           "date": "2026-11-09",
           "notes": [
-            "More compact control panel (620 x 850, down from 670 x 1300).",
-            "Removed the decorative icons; the IP field is now labelled \"Set Control IP\".",
-            "No change to the driver script or controls."
+            "Minor layout and graphical changes."
           ]
         },
         {
@@ -914,6 +956,38 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Soundtrack Your Brand/Sound Zone/Soundtrack-Your-Brand.png",
       "brandLogoPath": "Drivers/Soundtrack Your Brand/Soundtrack Your Brand.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Soundtrack Your Brand/Soundtrack Your Brand.png"
+    },
+    {
+      "brand": "Symetrix",
+      "product": "Composer DSP",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls faders, buttons, selectors and presets, and shows meters and LEDs, on a Symetrix Composer DSP (Radius NX, Prism, Edge, Solus NX) over the Symetrix Control Protocol. Each control's Composer control number is typed into the box beside it.",
+      "category": "Control",
+      "tested": "hardware",
+      "author": "symetrix",
+      "otherSupportedProducts": [
+        "Radius NX",
+        "Prism",
+        "Edge",
+        "Solus NX"
+      ],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Symetrix/Composer DSP/Symetrix-Composer-DSP.cogdriver",
+      "infoPath": "Drivers/Symetrix/Composer DSP/Symetrix-Composer-DSP-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Symetrix/Composer DSP/Symetrix-Composer-DSP.cogdriver",
+      "screenshotPath": "Drivers/Symetrix/Composer DSP/Symetrix-Composer-DSP.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Symetrix/Composer DSP/Symetrix-Composer-DSP.png",
+      "brandLogoPath": "Drivers/Symetrix/Symetrix.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Symetrix/Symetrix.png"
     }
   ]
 }

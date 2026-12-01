@@ -13,8 +13,7 @@
       "version": "1.0.1",
       "date": "2026-11-17",
       "notes": [
-        "New standard panel: Sennheiser header, stock Cognio controls; Identify is back on the panel.",
-        "Connect Offline replaces the Autoconnect, Connect and Disconnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
+        "Identify is back on the panel.",
         "Connected lights only after the receiver answers, and a receiver that stops answering is dropped and retried."
       ]
     },

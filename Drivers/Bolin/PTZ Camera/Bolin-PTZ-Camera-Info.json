@@ -13,8 +13,7 @@
       "version": "1.0.1",
       "date": "2026-11-17",
       "notes": [
-        "New standard panel: Bolin header, stock Cognio controls; the zoom + and - buttons now match what they do.",
-        "Connect Offline replaces the Connect and Disconnect buttons: online the driver always connects; offline it connects only while Connect Offline is on.",
+        "The zoom + and - buttons now match what they do.",
         "Connected lights only after the camera answers, and a camera that stops answering is dropped and retried."
       ]
     },
