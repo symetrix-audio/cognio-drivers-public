@@ -1,0 +1,20 @@
+{
+  "brand": "Roku",
+  "product": "Remote Control",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a Roku streaming player or Roku TV over the network: navigation, playback, volume and power, with device name, model and power state shown.",
+  "category": "Streaming",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

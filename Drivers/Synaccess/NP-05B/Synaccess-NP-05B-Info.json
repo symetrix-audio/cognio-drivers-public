@@ -1,0 +1,20 @@
+{
+  "brand": "Synaccess",
+  "product": "NP-05B",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a Synaccess NP-05B netBooter over the network: switch, reboot and monitor its five outlets, all outlets on or off, and a timed power-on and power-off sequence.",
+  "category": "Power",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "Other",
+  "product": "Generic Display",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a display over the network with ready-made command sets for Sony, Samsung, Philips, MAXHUB, LG, NEC, Avocor and SunBrite, or your own commands: power, four sources, volume, mute and four custom commands, all editable.",
+  "category": "Video",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

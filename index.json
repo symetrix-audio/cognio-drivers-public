@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T18:23:30.789Z",
-  "sourceCommit": "7f3e11e257472cd4e213775c10cfe20323d46675",
-  "count": 28,
+  "generatedAt": "2026-12-02T16:02:56.570Z",
+  "sourceCommit": "1ee751460a6d22b2433a3bf36eab00523e77dc05",
+  "count": 38,
   "drivers": [
     {
       "brand": "AREC",
@@ -115,6 +115,33 @@
       "productUrl": "https://www.audio-technica.com/en-us/atnd1061",
       "screenshotPath": "Drivers/Audio-Technica/ATND1061/Audio-Technica-ATND1061.png",
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/ATND1061/Audio-Technica-ATND1061.png",
+      "brandLogoPath": "Drivers/Audio-Technica/Audio-Technica.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/Audio-Technica.png"
+    },
+    {
+      "brand": "Audio-Technica",
+      "product": "System 20",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Output type, output level, high-pass filter, mute, transmitter gain, mute mode, battery type and identify for each channel of the Audio-Technica System 20 PRO ATW-R1440 4-channel receiver, over A-T IP control (TCP 17200).",
+      "category": "Microphone",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Audio-Technica/System 20/Audio-Technica-System-20.cogdriver",
+      "infoPath": "Drivers/Audio-Technica/System 20/Audio-Technica-System-20-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/System 20/Audio-Technica-System-20.cogdriver",
+      "screenshotPath": "Drivers/Audio-Technica/System 20/Audio-Technica-System-20.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/System 20/Audio-Technica-System-20.png",
       "brandLogoPath": "Drivers/Audio-Technica/Audio-Technica.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/Audio-Technica.png"
     },
@@ -691,6 +718,31 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Netvio/Netvio.png"
     },
     {
+      "brand": "Other",
+      "product": "Generic Display",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a display over the network with ready-made command sets for Sony, Samsung, Philips, MAXHUB, LG, NEC, Avocor and SunBrite, or your own commands: power, four sources, volume, mute and four custom commands, all editable.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Other/Generic Display/Other-Generic-Display.cogdriver",
+      "infoPath": "Drivers/Other/Generic Display/Other-Generic-Display-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/Generic Display/Other-Generic-Display.cogdriver",
+      "screenshotPath": "Drivers/Other/Generic Display/Other-Generic-Display.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/Generic Display/Other-Generic-Display.png"
+    },
+    {
       "brand": "PJLINK",
       "product": "Projector",
       "version": "1.0.1",
@@ -792,6 +844,33 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Renkus-Heinz/Renkus-Heinz.png"
     },
     {
+      "brand": "Roku",
+      "product": "Remote Control",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a Roku streaming player or Roku TV over the network: navigation, playback, volume and power, with device name, model and power state shown.",
+      "category": "Streaming",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Roku/Remote Control/Roku-Remote-Control.cogdriver",
+      "infoPath": "Drivers/Roku/Remote Control/Roku-Remote-Control-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Roku/Remote Control/Roku-Remote-Control.cogdriver",
+      "screenshotPath": "Drivers/Roku/Remote Control/Roku-Remote-Control.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Roku/Remote Control/Roku-Remote-Control.png",
+      "brandLogoPath": "Drivers/Roku/Roku.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Roku/Roku.png"
+    },
+    {
       "brand": "Sennheiser",
       "product": "EW-DX",
       "version": "1.0.1",
@@ -861,6 +940,33 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Sennheiser.png"
     },
     {
+      "brand": "Sennheiser",
+      "product": "TCC2",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Mute, beam position, audio level, room noise, TruVoiceLift, noise gate, priority and exclusion zones, 7-band EQ and LED settings for the Sennheiser TeamConnect Ceiling 2, over Sennheiser Sound Control (TCP 45).",
+      "category": "Microphone",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Sennheiser/TCC2/Sennheiser-TCC2.cogdriver",
+      "infoPath": "Drivers/Sennheiser/TCC2/Sennheiser-TCC2-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/TCC2/Sennheiser-TCC2.cogdriver",
+      "screenshotPath": "Drivers/Sennheiser/TCC2/Sennheiser-TCC2.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/TCC2/Sennheiser-TCC2.png",
+      "brandLogoPath": "Drivers/Sennheiser/Sennheiser.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Sennheiser.png"
+    },
+    {
       "brand": "Shure",
       "product": "MXA310",
       "version": "1.0.0",
@@ -884,6 +990,33 @@
       "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/MXA310/Shure-MXA310.cogdriver",
       "screenshotPath": "Drivers/Shure/MXA310/Shure-MXA310.png",
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/MXA310/Shure-MXA310.png",
+      "brandLogoPath": "Drivers/Shure/Shure.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/Shure.png"
+    },
+    {
+      "brand": "Shure",
+      "product": "MXA920",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a Shure MXA920 ceiling array microphone over the network: gain, mute and meters for its eight channels and automix output, device mute, LED brightness, preset recall and identify, with model, firmware and network details shown.",
+      "category": "Microphone",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Shure/MXA920/Shure-MXA920.cogdriver",
+      "infoPath": "Drivers/Shure/MXA920/Shure-MXA920-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/MXA920/Shure-MXA920.cogdriver",
+      "screenshotPath": "Drivers/Shure/MXA920/Shure-MXA920.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/MXA920/Shure-MXA920.png",
       "brandLogoPath": "Drivers/Shure/Shure.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/Shure.png"
     },
@@ -988,6 +1121,144 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Symetrix/Composer DSP/Symetrix-Composer-DSP.png",
       "brandLogoPath": "Drivers/Symetrix/Symetrix.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Symetrix/Symetrix.png"
+    },
+    {
+      "brand": "Synaccess",
+      "product": "NP-05B",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a Synaccess NP-05B netBooter over the network: switch, reboot and monitor its five outlets, all outlets on or off, and a timed power-on and power-off sequence.",
+      "category": "Power",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Synaccess/NP-05B/Synaccess-NP-05B.cogdriver",
+      "infoPath": "Drivers/Synaccess/NP-05B/Synaccess-NP-05B-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Synaccess/NP-05B/Synaccess-NP-05B.cogdriver",
+      "screenshotPath": "Drivers/Synaccess/NP-05B/Synaccess-NP-05B.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Synaccess/NP-05B/Synaccess-NP-05B.png",
+      "brandLogoPath": "Drivers/Synaccess/Synaccess.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Synaccess/Synaccess.png"
+    },
+    {
+      "brand": "Visionary Solutions",
+      "product": "Duet-5200-5100-Decoders",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Managed device driver for the Visionary Series 5 Decoders.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Visionary Solutions/Duet-5200-5100-Decoder/Visionary-Duet-5200-5100.cogdriver",
+      "infoPath": "Drivers/Visionary Solutions/Duet-5200-5100-Decoder/Visionary-Duet-5200-5100-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Duet-5200-5100-Decoder/Visionary-Duet-5200-5100.cogdriver",
+      "screenshotPath": "Drivers/Visionary Solutions/Duet-5200-5100-Decoder/Visionary-Duet-5200-5100.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Duet-5200-5100-Decoder/Visionary-Duet-5200-5100.png",
+      "brandLogoPath": "Drivers/Visionary Solutions/Visionary Solutions.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Visionary Solutions.png"
+    },
+    {
+      "brand": "Visionary Solutions",
+      "product": "Duet-5200-Encoder",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Managed device driver for the Visionary Solutions Duet-5200-Encoder.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [
+        "Duet 4K Encoder",
+        "NE-5200-ENC"
+      ],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Visionary Solutions/Duet-5200-Encoder/Visionary-Solutions-Duet-5200-Encoder.cogdriver",
+      "infoPath": "Drivers/Visionary Solutions/Duet-5200-Encoder/Visionary-Solutions-Duet-5200-Encoder-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Duet-5200-Encoder/Visionary-Solutions-Duet-5200-Encoder.cogdriver",
+      "screenshotPath": "Drivers/Visionary Solutions/Duet-5200-Encoder/Visionary-Solutions-Duet-5200-Encoder.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Duet-5200-Encoder/Visionary-Solutions-Duet-5200-Encoder.png",
+      "brandLogoPath": "Drivers/Visionary Solutions/Visionary Solutions.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Visionary Solutions.png"
+    },
+    {
+      "brand": "Visual Productions",
+      "product": "CueCore2",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a Visual Productions CueCore2 lighting controller over UDP: go, back, release and jump to cue on its six playbacks, playback and master intensity and rate, release all and master fade time, with cue and level feedback from the unit.",
+      "category": "Lighting",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Visual Productions/CueCore2/Visual-Productions-CueCore2.cogdriver",
+      "infoPath": "Drivers/Visual Productions/CueCore2/Visual-Productions-CueCore2-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visual Productions/CueCore2/Visual-Productions-CueCore2.cogdriver",
+      "screenshotPath": "Drivers/Visual Productions/CueCore2/Visual-Productions-CueCore2.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visual Productions/CueCore2/Visual-Productions-CueCore2.png",
+      "brandLogoPath": "Drivers/Visual Productions/Visual Productions.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visual Productions/Visual Productions.png"
+    },
+    {
+      "brand": "vMix",
+      "product": "vMix",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls vMix live production software over its web API: program and preview for inputs 1-8 with tally, cut and fade, master volume and mute, and recording, streaming and external output, with state read back from vMix.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/vMix/vMix/vMix-vMix.cogdriver",
+      "infoPath": "Drivers/vMix/vMix/vMix-vMix-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/vMix/vMix/vMix-vMix.cogdriver",
+      "screenshotPath": "Drivers/vMix/vMix/vMix-vMix.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/vMix/vMix/vMix-vMix.png",
+      "brandLogoPath": "Drivers/vMix/vMix.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/vMix/vMix.png"
     }
   ]
 }

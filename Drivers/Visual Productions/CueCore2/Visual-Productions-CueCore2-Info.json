@@ -1,0 +1,20 @@
+{
+  "brand": "Visual Productions",
+  "product": "CueCore2",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a Visual Productions CueCore2 lighting controller over UDP: go, back, release and jump to cue on its six playbacks, playback and master intensity and rate, release all and master fade time, with cue and level feedback from the unit.",
+  "category": "Lighting",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

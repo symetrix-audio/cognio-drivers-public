@@ -1,0 +1,20 @@
+{
+  "brand": "Shure",
+  "product": "MXA920",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a Shure MXA920 ceiling array microphone over the network: gain, mute and meters for its eight channels and automix output, device mute, LED brightness, preset recall and identify, with model, firmware and network details shown.",
+  "category": "Microphone",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

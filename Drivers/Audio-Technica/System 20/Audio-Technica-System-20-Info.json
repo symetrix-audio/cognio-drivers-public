@@ -1,0 +1,20 @@
+{
+  "brand": "Audio-Technica",
+  "product": "System 20",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Output type, output level, high-pass filter, mute, transmitter gain, mute mode, battery type and identify for each channel of the Audio-Technica System 20 PRO ATW-R1440 4-channel receiver, over A-T IP control (TCP 17200).",
+  "category": "Microphone",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}
