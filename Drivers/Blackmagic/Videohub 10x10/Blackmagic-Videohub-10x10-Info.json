@@ -1,0 +1,20 @@
+{
+  "brand": "Blackmagic",
+  "product": "Videohub 10x10",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a Blackmagic Videohub 10x10 video router: route any of 10 sources to any of 10 destinations, with live routing feedback and the router's model and name.",
+  "category": "Video",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

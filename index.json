@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T16:02:56.570Z",
-  "sourceCommit": "1ee751460a6d22b2433a3bf36eab00523e77dc05",
-  "count": 38,
+  "generatedAt": "2026-12-02T23:41:59.684Z",
+  "sourceCommit": "8a31b3b4f745806cb931837103a977f3a31d755d",
+  "count": 48,
   "drivers": [
     {
       "brand": "AREC",
@@ -146,6 +146,33 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/Audio-Technica.png"
     },
     {
+      "brand": "AVPro Global Holdings",
+      "product": "ConferX Matrix Switcher",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls an AVPro Edge conferX AC-CX84-AUHD-HBT 8x4 4K presentation matrix: video and audio routing for 4 outputs, output scaling, mic/line mixing and external audio levels, with live feedback.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/AVPro Global Holdings/ConferX Matrix Switcher/AVPro-Global-Holdings-ConferX-Matrix-Switcher.cogdriver",
+      "infoPath": "Drivers/AVPro Global Holdings/ConferX Matrix Switcher/AVPro-Global-Holdings-ConferX-Matrix-Switcher-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/AVPro Global Holdings/ConferX Matrix Switcher/AVPro-Global-Holdings-ConferX-Matrix-Switcher.cogdriver",
+      "screenshotPath": "Drivers/AVPro Global Holdings/ConferX Matrix Switcher/AVPro-Global-Holdings-ConferX-Matrix-Switcher.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/AVPro Global Holdings/ConferX Matrix Switcher/AVPro-Global-Holdings-ConferX-Matrix-Switcher.png",
+      "brandLogoPath": "Drivers/AVPro Global Holdings/AVPro Global Holdings.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/AVPro Global Holdings/AVPro Global Holdings.png"
+    },
+    {
       "brand": "BirdDog",
       "product": "BD4KHDMI",
       "version": "1.0.1",
@@ -176,6 +203,33 @@
       "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/BD4KHDMI/BirdDog-BD4KHDMI.cogdriver",
       "screenshotPath": "Drivers/BirdDog/BD4KHDMI/BirdDog-BD4KHDMI.png",
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/BD4KHDMI/BirdDog-BD4KHDMI.png",
+      "brandLogoPath": "Drivers/BirdDog/BirdDog.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/BirdDog.png"
+    },
+    {
+      "brand": "BirdDog",
+      "product": "P400 PTZ Camera",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a BirdDog P400 PTZ camera: pan, tilt, zoom, focus, iris, presets and video mute over VISCA over IP, with reboot and restart through the camera's web API.",
+      "category": "Cameras",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/BirdDog/P400 PTZ Camera/BirdDog-P400-PTZ-Camera.cogdriver",
+      "infoPath": "Drivers/BirdDog/P400 PTZ Camera/BirdDog-P400-PTZ-Camera-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/P400 PTZ Camera/BirdDog-P400-PTZ-Camera.cogdriver",
+      "screenshotPath": "Drivers/BirdDog/P400 PTZ Camera/BirdDog-P400-PTZ-Camera.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/P400 PTZ Camera/BirdDog-P400-PTZ-Camera.png",
       "brandLogoPath": "Drivers/BirdDog/BirdDog.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/BirdDog.png"
     },
@@ -220,6 +274,33 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Bitfocus/Companion/Bitfocus-Companion.png",
       "brandLogoPath": "Drivers/Bitfocus/Bitfocus.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Bitfocus/Bitfocus.png"
+    },
+    {
+      "brand": "Blackmagic",
+      "product": "Videohub 10x10",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a Blackmagic Videohub 10x10 video router: route any of 10 sources to any of 10 destinations, with live routing feedback and the router's model and name.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Blackmagic/Videohub 10x10/Blackmagic-Videohub-10x10.cogdriver",
+      "infoPath": "Drivers/Blackmagic/Videohub 10x10/Blackmagic-Videohub-10x10-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Blackmagic/Videohub 10x10/Blackmagic-Videohub-10x10.cogdriver",
+      "screenshotPath": "Drivers/Blackmagic/Videohub 10x10/Blackmagic-Videohub-10x10.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Blackmagic/Videohub 10x10/Blackmagic-Videohub-10x10.png",
+      "brandLogoPath": "Drivers/Blackmagic/Blackmagic.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Blackmagic/Blackmagic.png"
     },
     {
       "brand": "Bolin",
@@ -323,6 +404,33 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BZBGear/BG-ADAMO-4K/BZBGear-BG-ADAMO-4K.png",
       "brandLogoPath": "Drivers/BZBGear/BZBGear.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BZBGear/BZBGear.png"
+    },
+    {
+      "brand": "Canon",
+      "product": "PTZ Cameras Control",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls Canon PTZ cameras over the Canon XC HTTP protocol: power, pan, tilt, zoom, home and eight presets.",
+      "category": "Cameras",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Canon/PTZ Cameras Control/Canon-PTZ-Cameras-Control.cogdriver",
+      "infoPath": "Drivers/Canon/PTZ Cameras Control/Canon-PTZ-Cameras-Control-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Canon/PTZ Cameras Control/Canon-PTZ-Cameras-Control.cogdriver",
+      "screenshotPath": "Drivers/Canon/PTZ Cameras Control/Canon-PTZ-Cameras-Control.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Canon/PTZ Cameras Control/Canon-PTZ-Cameras-Control.png",
+      "brandLogoPath": "Drivers/Canon/Canon.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Canon/Canon.png"
     },
     {
       "brand": "Datavideo",
@@ -496,6 +604,33 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Global-Cache/Global-Cache.png"
     },
     {
+      "brand": "Global Cache",
+      "product": "iTach IP2IR",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a Global Cache iTach IP2IR: sends up to 20 IR commands, each entered as a Global Cache sendir string, with identify.",
+      "category": "Control",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Global-Cache/iTach IP2IR/Global-Cache-iTach-IP2IR.cogdriver",
+      "infoPath": "Drivers/Global-Cache/iTach IP2IR/Global-Cache-iTach-IP2IR-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Global-Cache/iTach IP2IR/Global-Cache-iTach-IP2IR.cogdriver",
+      "screenshotPath": "Drivers/Global-Cache/iTach IP2IR/Global-Cache-iTach-IP2IR.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Global-Cache/iTach IP2IR/Global-Cache-iTach-IP2IR.png",
+      "brandLogoPath": "Drivers/Global-Cache/Global-Cache.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Global-Cache/Global-Cache.png"
+    },
+    {
       "brand": "Inogeni",
       "product": "CAM Series",
       "version": "1.0.2",
@@ -535,6 +670,33 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Inogeni/CAM Series/Inogeni-CAM-Series.png",
       "brandLogoPath": "Drivers/Inogeni/Inogeni.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Inogeni/Inogeni.png"
+    },
+    {
+      "brand": "Kramer",
+      "product": "VS-66N",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a Kramer VS-66N 6x6 video matrix switcher: route any of 6 inputs to each of 6 outputs, with routing feedback, and save or recall 6 presets.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Kramer/VS-66N/Kramer-VS-66N.cogdriver",
+      "infoPath": "Drivers/Kramer/VS-66N/Kramer-VS-66N-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Kramer/VS-66N/Kramer-VS-66N.cogdriver",
+      "screenshotPath": "Drivers/Kramer/VS-66N/Kramer-VS-66N.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Kramer/VS-66N/Kramer-VS-66N.png",
+      "brandLogoPath": "Drivers/Kramer/Kramer.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Kramer/Kramer.png"
     },
     {
       "brand": "Lab Gruppen",
@@ -632,6 +794,60 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/Network Connect/LEA-Professional-Network-Connect.png",
       "brandLogoPath": "Drivers/LEA Professional/LEA Professional.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/LEA Professional.png"
+    },
+    {
+      "brand": "Minrray",
+      "product": "PTZ Cameras Control",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls Minrray PTZ cameras over VISCA on TCP: power, pan, tilt, zoom, home and eight presets.",
+      "category": "Cameras",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Minrray/PTZ Cameras Control/Minrray-PTZ-Cameras-Control.cogdriver",
+      "infoPath": "Drivers/Minrray/PTZ Cameras Control/Minrray-PTZ-Cameras-Control-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Minrray/PTZ Cameras Control/Minrray-PTZ-Cameras-Control.cogdriver",
+      "screenshotPath": "Drivers/Minrray/PTZ Cameras Control/Minrray-PTZ-Cameras-Control.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Minrray/PTZ Cameras Control/Minrray-PTZ-Cameras-Control.png",
+      "brandLogoPath": "Drivers/Minrray/Minrray.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Minrray/Minrray.png"
+    },
+    {
+      "brand": "MuxLab",
+      "product": "Muximus Network Controller",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a MuxLab Muximus network controller over its HTTP API: direct transmitter-to-receiver routing, preset recall and custom API calls.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/MuxLab/Muximus Network Controller/MuxLab-Muximus-Network-Controller.cogdriver",
+      "infoPath": "Drivers/MuxLab/Muximus Network Controller/MuxLab-Muximus-Network-Controller-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/MuxLab/Muximus Network Controller/MuxLab-Muximus-Network-Controller.cogdriver",
+      "screenshotPath": "Drivers/MuxLab/Muximus Network Controller/MuxLab-Muximus-Network-Controller.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/MuxLab/Muximus Network Controller/MuxLab-Muximus-Network-Controller.png",
+      "brandLogoPath": "Drivers/MuxLab/MuxLab.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/MuxLab/MuxLab.png"
     },
     {
       "brand": "NETIO",
@@ -741,6 +957,33 @@
       "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/Generic Display/Other-Generic-Display.cogdriver",
       "screenshotPath": "Drivers/Other/Generic Display/Other-Generic-Display.png",
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/Generic Display/Other-Generic-Display.png"
+    },
+    {
+      "brand": "Panasonic",
+      "product": "PTZ Cameras Control",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls Panasonic AW-series PTZ cameras over Panasonic's HTTP CGI protocol: power, pan, tilt, zoom, home and eight presets.",
+      "category": "Cameras",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Panasonic/PTZ Cameras Control/Panasonic-PTZ-Cameras-Control.cogdriver",
+      "infoPath": "Drivers/Panasonic/PTZ Cameras Control/Panasonic-PTZ-Cameras-Control-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Panasonic/PTZ Cameras Control/Panasonic-PTZ-Cameras-Control.cogdriver",
+      "screenshotPath": "Drivers/Panasonic/PTZ Cameras Control/Panasonic-PTZ-Cameras-Control.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Panasonic/PTZ Cameras Control/Panasonic-PTZ-Cameras-Control.png",
+      "brandLogoPath": "Drivers/Panasonic/Panasonic.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Panasonic/Panasonic.png"
     },
     {
       "brand": "PJLINK",
@@ -869,6 +1112,33 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Roku/Remote Control/Roku-Remote-Control.png",
       "brandLogoPath": "Drivers/Roku/Roku.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Roku/Roku.png"
+    },
+    {
+      "brand": "Samsung",
+      "product": "Commercial Displays",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls Samsung commercial displays over MDC on TCP: power, input source, volume and mute, with live status and model name.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Samsung/Commercial Displays/Samsung-Commercial-Displays.cogdriver",
+      "infoPath": "Drivers/Samsung/Commercial Displays/Samsung-Commercial-Displays-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Samsung/Commercial Displays/Samsung-Commercial-Displays.cogdriver",
+      "screenshotPath": "Drivers/Samsung/Commercial Displays/Samsung-Commercial-Displays.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Samsung/Commercial Displays/Samsung-Commercial-Displays.png",
+      "brandLogoPath": "Drivers/Samsung/Samsung.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Samsung/Samsung.png"
     },
     {
       "brand": "Sennheiser",

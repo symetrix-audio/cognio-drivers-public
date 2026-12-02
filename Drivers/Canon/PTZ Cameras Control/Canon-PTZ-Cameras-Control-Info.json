@@ -1,0 +1,20 @@
+{
+  "brand": "Canon",
+  "product": "PTZ Cameras Control",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls Canon PTZ cameras over the Canon XC HTTP protocol: power, pan, tilt, zoom, home and eight presets.",
+  "category": "Cameras",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

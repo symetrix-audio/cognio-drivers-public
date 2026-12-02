@@ -1,0 +1,20 @@
+{
+  "brand": "Kramer",
+  "product": "VS-66N",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a Kramer VS-66N 6x6 video matrix switcher: route any of 6 inputs to each of 6 outputs, with routing feedback, and save or recall 6 presets.",
+  "category": "Video",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

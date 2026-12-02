@@ -1,0 +1,20 @@
+{
+  "brand": "Global Cache",
+  "product": "iTach IP2IR",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a Global Cache iTach IP2IR: sends up to 20 IR commands, each entered as a Global Cache sendir string, with identify.",
+  "category": "Control",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-02",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}
