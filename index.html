@@ -29,6 +29,11 @@
     overrides any earlier Accept for as long as the browser sends it.
   The visitor's choice is stored in localStorage under "cognio-analytics-consent"
   and re-applied here before the tag configures, on every page load.
+  - Inside Cognio DesignOps the page is opened with ?analytics=granted or
+    ?analytics=denied, taken from the app's "Enable usage analytics" setting. That
+    answer is used instead of the banner (which is never shown, nor its footer link)
+    and isn't saved, so changing the setting takes effect on the next load. With
+    "denied" the Google tag isn't loaded at all. GPC still wins over "granted".
 -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -52,6 +57,10 @@
     });
     var saved = null;
     try { saved = localStorage.getItem("cognio-analytics-consent"); } catch (e) { /* storage blocked */ }
+    var fromApp = new URLSearchParams(location.search).get("analytics");
+    if (fromApp !== "granted" && fromApp !== "denied") fromApp = null;
+    window.cognioAnalyticsFromApp = fromApp;
+    if (fromApp) saved = fromApp;
     if (navigator.globalPrivacyControl === true) {
       // GPC opt-out signal: wins over any saved choice. The saved choice is
       // left in place, so it applies again if the visitor turns GPC off.
@@ -66,8 +75,17 @@
     allow_google_signals: false,
     allow_ad_personalization_signals: false
   });
+  // DesignOps with usage analytics off: nothing goes to Google, not even the
+  // cookieless pings Consent Mode sends when analytics storage is denied.
+  if (window.cognioAnalyticsFromApp !== "denied") {
+    (function () {
+      var tag = document.createElement("script");
+      tag.async = true;
+      tag.src = "https://www.googletagmanager.com/gtag/js?id=G-99Z52XH46H";
+      document.head.appendChild(tag);
+    })();
+  }
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-99Z52XH46H"></script>
 <!--
   Theme. ?theme=dark / ?theme=light forces one (Cognio DesignOps opens this
   page as a tab with ?theme=dark so it matches its other tabs). Otherwise the
@@ -497,7 +515,7 @@
 <footer class="site">
   Cognio Driver Library · drivers are provided as <code>.cogdriver</code> files.
   <span class="privacy-link" hidden>· <a href="#" rel="noopener">Privacy policy</a></span>
-  · <button type="button" class="link-btn" id="consentSettings">Cookie settings</button>
+  <span id="consentSettingsItem">· <button type="button" class="link-btn" id="consentSettings">Cookie settings</button></span>
 </footer>
 
 <!-- Analytics consent banner. Shown until the visitor makes a choice; reopened
@@ -992,7 +1010,12 @@
   document.getElementById("consentSettings").addEventListener("click", function () { elConsent.hidden = false; });
   document.getElementById("gpcClose").addEventListener("click", function () { elConsent.hidden = true; });
 
-  if (navigator.globalPrivacyControl === true) {
+  if (window.cognioAnalyticsFromApp) {
+    // DesignOps has already answered from its own setting (applied in the head
+    // script), and that is where it's changed, so the page doesn't ask.
+    document.getElementById("consentSettingsItem").hidden = true;
+    if (window.cognioAnalyticsFromApp === "denied") clearGaCookies();
+  } else if (navigator.globalPrivacyControl === true) {
     // The browser has already said no (consent was denied in the head script).
     // Don't ask; "Cookie settings" explains why analytics is off instead.
     ["consentText", "consentActions"].forEach(function (id) { document.getElementById(id).hidden = true; });
