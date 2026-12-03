@@ -1,105 +1,78 @@
-# cognio-drivers-public
+# Cognio Driver Library
 
-Public repository for completed Cognio device drivers.
+Released Cognio managed device drivers from Symetrix, and the website that
+lists them: **https://drivers.symetrix.co/**
 
-## Driver library website
+## Using the library
 
-`index.html` is a self-contained, dependency-free page that lists every
-released driver and lets you filter by manufacturer, category, and validation
-level. A short key under the Validation filter explains each level
-(Spec-built, Hardware-verified, Field-validated). It reads `index.json`
-(regenerated automatically by the release pipeline in the private
-`cognio-drivers` repo) and links to each driver's `.cogdriver` download.
+Each driver has a card showing what it controls, its version, the minimum
+Cognio DesignOps version it needs, who wrote it, and how it has been
+validated. Click **Download** to get the driver as a `.cogdriver` file.
 
-Once GitHub Pages is enabled (Settings → Pages → Deploy from a branch →
-`main` / root), the library is published at:
+You can search, and filter by manufacturer, category and validation level:
 
-**https://symetrix-audio.github.io/cognio-drivers-public/**
+- **Spec-built:** built from the manufacturer's published control protocol,
+  but not yet tested on a real device.
+- **Hardware-verified:** tested by the driver's author against the real device.
+- **Field-validated:** confirmed in a live installation by a customer or the
+  manufacturer.
 
-### Dark mode
+Each card has release notes listing what changed in each version.
 
-The page has a dark theme that uses the Cognio DesignOps palette
-(`primaryTheme.ts` in `fast-fish-react-app`) and layout, so it looks like the
-app's manager tabs (e.g. Presets Manager) when DesignOps shows it as a tab.
+To share a driver, hover over its card and click **Copy link**. The link keeps
+working when the driver is updated.
 
-- On the web the page follows the visitor's OS light/dark setting, and is
-  light when the OS states no preference.
-- `?theme=dark` forces dark. DesignOps should open the page with this.
-- `?theme=light` forces light.
+The page follows your system's light or dark setting.
 
-**Copy link** drops `?theme`, so a link copied inside DesignOps opens in
-the recipient's own theme.
+## Use in Cognio DesignOps
 
-## Analytics and consent
+Cognio DesignOps shows this library in a tab of its own (**Tools → Control
+Driver Library**).
 
-The page reports to Google Analytics 4 (measurement ID `G-99Z52XH46H`) using
-Consent Mode v2:
+- **Downloads go straight into your site.** Clicking **Download** adds the
+  driver to the open site's Toolkit, under Managed Devices.
+- **Installed drivers are marked.** Drivers already in your site's Toolkit
+  show **Installed**, or **Update** when a newer release is available. To do
+  this, DesignOps tells the page which drivers the open site has and which
+  release each came from. That information stays on your computer; the page
+  doesn't send it anywhere.
+- **Analytics follow your DesignOps setting.** The page doesn't show a cookie
+  banner in DesignOps. It uses your **Enable usage analytics** setting instead
+  (see below).
+- Links to other websites open in your web browser.
 
-- **EEA / UK / Switzerland:** analytics is off by default. No GA cookies are
-  set until the visitor clicks **Accept** in the consent banner.
-- **Everywhere else:** analytics is on by default. **Decline** opts out.
-- Advertising features (ad storage, Google signals, ad personalization) are
-  always off. GA cookies are host-only, so they're never shared with
-  www.symetrix.co.
-- The visitor's choice is saved in their browser. **Cookie settings** in the
-  footer reopens the banner so they can change it.
-- **Global Privacy Control (GPC)** is honoured. If the browser sends the GPC
-  opt-out signal (`navigator.globalPrivacyControl`), the page treats it as
-  **Decline**: analytics is off, the banner isn't shown, and any existing GA
-  cookies are removed. The signal overrides an earlier Accept for as long as the
-  browser sends it. **Cookie settings** then explains that GPC is on instead of
-  offering a choice.
-- Every **Download** click sends a `file_download` event with `driver_brand`,
-  `driver_product` and `driver_version`. Register those three as event-scoped
-  custom dimensions in GA Admin to report on them.
-- Download counts are a **lower bound**. Left click, Ctrl/Cmd+click, Enter and
-  middle-click are counted. Right-click → "Save link as…" can't be seen by the
-  page, so those downloads are missed. Read the numbers as trends, not exact
-  totals.
-- Downloads also show up as **outbound clicks**, because the files are served
-  from `raw.githubusercontent.com` and GA4's enhanced measurement logs clicks to
-  other domains automatically. When reporting outbound clicks, filter out
-  `link_domain = raw.githubusercontent.com` so each download isn't counted twice.
-  Outbound clicks stay on so that "Manufacturer product page" clicks are still
-  tracked.
+## Analytics and privacy
 
-The banner and footer link to the Symetrix privacy policy, set by `PRIVACY_URL`
-in `index.html`.
+The library uses Google Analytics to count visits and driver downloads, so we
+know which drivers matter most.
 
-## Contents
+- **What's recorded:** page visits, and for each download, the driver's brand,
+  product and version. Clicks on links to manufacturers' websites are recorded
+  too.
+- **No advertising.** Advertising features and Google signals are turned off,
+  and the data is used only for analytics. Analytics cookies belong to this
+  site alone and aren't shared with www.symetrix.co.
+- **Your choice:**
+  - In the EEA, the UK and Switzerland, analytics is off until you click
+    **Accept** in the cookie banner.
+  - Elsewhere it's on unless you click **Decline**.
+  - Your choice is remembered in your browser. **Cookie settings** at the
+    bottom of the page lets you change it.
+- **Global Privacy Control** is honoured. If your browser sends it, analytics is
+  off, you won't be asked, and any analytics cookies are removed.
+- **In Cognio DesignOps** there is no banner. When **Enable usage analytics**
+  is on, visits and downloads are counted as described above. When it's off,
+  Google Analytics isn't loaded at all. Global Privacy Control still applies.
 
-- `index.html` — the driver library page (hand-written, no build step). Each
-  card shows the driver's category, version, minimum supported Cognio Design Ops
-  version (`Cognio <minVersion>+`), validation level, and author as badges. When a
-  driver's `index.json` entry includes image URLs it shows the brand logo inline
-  next to the brand name and the driver screenshot as a clickable thumbnail that
-  opens full size in a lightbox.
-- `index.json` — machine-readable catalog of released drivers, regenerated on
-  each release. Starts empty until the first driver is released. Each entry
-  carries the driver's `version` and `minVersion` (the minimum Cognio Design Ops
-  version that supports it), `author` (`symetrix` | `manufacturer` |
-  `community`; the page adds an Author filter once more than one kind is
-  published), and optionally `brandLogoUrl` and `screenshotUrl`
-  (with matching `brandLogoPath` / `screenshotPath`), present only when that
-  image was shipped — so an imageless driver still renders cleanly. An entry may
-  also carry `productUrl`, a link to the manufacturer's product page for the
-  3rd-party device, present only when the driver author filled it in; the card
-  renders it as a "Manufacturer product page" link.
-  Each entry also carries `releaseNotes` — the driver's version history,
-  newest first, as `[{ "version": "1.0.1", "date": "2026-12-01", "notes": ["…"] }, …]`.
-  The card shows it as a collapsible **Release notes** section with each
-  version's publish date (the newest entry is tagged *Latest*); an entry without it renders no section.
-- **Linking to a driver.** Every card has an anchor named after the driver's
-  file slug, lowercased — e.g.
-  `https://drivers.symetrix.co/#shure-ulxd4q` for
-  `Drivers/Shure/ULXD4Q/Shure-ULXD4Q.cogdriver`. Opening that link scrolls to
-  the card and briefly highlights it (clearing any filters that would hide it).
-  Each card's **Copy link** button (shown when you hover over the card)
-  puts that URL on the clipboard. The slug
-  doesn't change between driver versions, so links stay valid across releases;
-  a link to a driver that is no longer listed just opens the full catalog.
-- `Drivers/<Brand>/<Product>/` — each released driver's `.cogdriver` bundle and
-  `-Info.json` metadata, plus (when provided) the driver screenshot
-  `<Slug>.png`. The shared brand logo lives one level up at
-  `Drivers/<Brand>/<Brand>.png`. All created and maintained automatically by the
-  release pipeline; do not edit by hand.
+See the [Symetrix privacy policy](https://www.symetrix.co/symetrix-privacy-policy).
+
+## What's in this repository
+
+- `index.html`: the library page.
+- `index.json`: the catalog of released drivers, which the page reads. It's
+  updated with every release.
+- `Drivers/<Brand>/<Product>/`: each driver's `.cogdriver` file and metadata,
+  with a screenshot when there is one.
+
+Drivers are published here by Symetrix's release process. Please don't edit
+these files by hand.
