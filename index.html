@@ -374,6 +374,12 @@
     padding: 10px 18px; border-radius: var(--r-sm); white-space: nowrap;
   }
   .dl:hover { background: var(--accent-hover); }
+  /* Inside Cognio DesignOps only: a driver the open site already has. */
+  .dl.installed, .dl.installed:hover {
+    background: transparent; color: var(--muted);
+    box-shadow: inset 0 0 0 1px var(--line); cursor: default;
+  }
+  .dl-note { margin-top: -4px; font-size: 12px; color: var(--muted); text-align: center; }
 
   .empty, .error {
     background: var(--panel); border: 1px dashed var(--line);
@@ -436,6 +442,7 @@
     border: 1px solid var(--accent);
   }
   :root[data-theme="dark"] .dl:hover { border-color: var(--accent-hover); }
+  :root[data-theme="dark"] .dl.installed { border-color: var(--line); box-shadow: none; }
   /* Outlined button: white outline, dims on hover. */
   :root[data-theme="dark"] .consent-actions .decline {
     background: transparent; color: #fff; border-color: #fff;
@@ -756,7 +763,6 @@
   }
 
   function cardHtml(d) {
-    var fileName = String(d.path || d.downloadUrl || "").split("/").pop() || "driver.cogdriver";
     var testedClass = d.tested === "hardware" ? "tested-hardware"
       : d.tested === "3rd party" ? "tested-3rd" : "tested-untested";
     var testedText = TESTED_LABEL[d.tested] || d.tested || TESTED_LABEL.untested;
@@ -791,13 +797,7 @@
         '</details>'
       : "";
 
-    // data-* attributes feed the GA4 file_download event (see the click
-    // handler below), so downloads report by brand / product / version.
-    var dl = d.downloadUrl
-      ? '<a class="dl" href="' + esc(d.downloadUrl) + '" download="' + esc(fileName) +
-        '" rel="noopener" data-brand="' + esc(d.brand) + '" data-product="' + esc(d.product) +
-        '" data-version="' + esc(d.version) + '">Download</a>'
-      : "";
+    var dl = downloadHtml(d);
 
     // Brand logo (optional): small, sits inline before the brand name. Only the
     // release pipeline emits brandLogoUrl, and only when the image shipped —
@@ -841,6 +841,69 @@
       '<div class="side">' + dl + shot + '</div>' +
     '</article>';
   }
+
+  // ---- installed state (inside Cognio DesignOps) ----
+  // DesignOps sets window.cognioInstalledDrivers to the drivers its open site
+  // has, as { <cogdriverId>: <library version it was imported at, or null> },
+  // and fires "cognio:installed-drivers" whenever that changes (an import, a
+  // new or opened site). Anywhere else it's never set and every card shows
+  // Download.
+  function installedVersion(d) {
+    var map = window.cognioInstalledDrivers;
+    if (!map || typeof map !== "object" || !d.cogdriverId ||
+        !Object.prototype.hasOwnProperty.call(map, d.cogdriverId)) return undefined;
+    return map[d.cogdriverId] || null;
+  }
+
+  // Numeric compare of "1.2.3" versions; a missing part counts as 0.
+  function versionLess(a, b) {
+    var pa = String(a).split("."), pb = String(b).split(".");
+    for (var i = 0; i < Math.max(pa.length, pb.length); i++) {
+      var x = parseInt(pa[i], 10) || 0, y = parseInt(pb[i], 10) || 0;
+      if (x !== y) return x < y;
+    }
+    return false;
+  }
+
+  function downloadHtml(d) {
+    if (!d.downloadUrl) return "";
+    var fileName = String(d.path || d.downloadUrl).split("/").pop() || "driver.cogdriver";
+    var installed = installedVersion(d);
+    // A driver imported from a file rather than from here has no version, so it
+    // can only show as installed, never as out of date.
+    if (installed !== undefined && !(installed && d.version && versionLess(installed, d.version))) {
+      return '<span class="dl installed" aria-disabled="true">Installed</span>' +
+        (installed ? '<span class="dl-note">v' + esc(installed) + '</span>' : "");
+    }
+    var update = installed !== undefined;
+    // DesignOps records ?version with the import, which is what lets this page
+    // offer an Update later. Elsewhere the link stays plain.
+    var href = window.cognioInstalledDrivers && d.version
+      ? d.downloadUrl + "?version=" + encodeURIComponent(d.version)
+      : d.downloadUrl;
+    // data-* attributes feed the GA4 file_download event (see the click
+    // handler below), so downloads report by brand / product / version.
+    return '<a class="dl" href="' + esc(href) + '" download="' + esc(fileName) +
+      '" rel="noopener" data-brand="' + esc(d.brand) + '" data-product="' + esc(d.product) +
+      '" data-version="' + esc(d.version) + '"' +
+      (update ? ' title="Update from v' + esc(installed) + ' to v' + esc(d.version) + '"' : "") +
+      '>' + (update ? "Update" : "Download") + '</a>' +
+      (update ? '<span class="dl-note">v' + esc(installed) + ' installed</span>' : "");
+  }
+
+  // Swap just the buttons, so open release notes and the scroll position stay put.
+  function refreshDownloads() {
+    var byId = {};
+    state.all.forEach(function (d) { byId[driverId(d)] = d; });
+    Array.prototype.forEach.call(elResults.querySelectorAll("article.card"), function (card) {
+      var d = byId[card.id];
+      var side = card.querySelector(".side");
+      if (!d || !side) return;
+      Array.prototype.forEach.call(side.querySelectorAll(".dl, .dl-note"), function (el) { el.remove(); });
+      side.insertAdjacentHTML("afterbegin", downloadHtml(d));
+    });
+  }
+  window.addEventListener("cognio:installed-drivers", refreshDownloads);
 
   // ---- lightbox ----
   var elLightbox = document.getElementById("lightbox");
