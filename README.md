@@ -16,6 +16,20 @@ Once GitHub Pages is enabled (Settings → Pages → Deploy from a branch →
 
 **https://symetrix-audio.github.io/cognio-drivers-public/**
 
+### Dark mode
+
+The page has a dark theme that uses the Cognio DesignOps palette
+(`primaryTheme.ts` in `fast-fish-react-app`) and layout, so it looks like the
+app's manager tabs (e.g. Presets Manager) when DesignOps shows it as a tab.
+
+- On the web the page follows the visitor's OS light/dark setting, and is
+  light when the OS states no preference.
+- `?theme=dark` forces dark. DesignOps should open the page with this.
+- `?theme=light` forces light.
+
+**Copy link** drops `?theme`, so a link copied inside DesignOps opens in
+the recipient's own theme.
+
 ## Analytics and consent
 
 The page reports to Google Analytics 4 (measurement ID `G-99Z52XH46H`) using
