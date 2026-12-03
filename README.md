@@ -30,6 +30,59 @@ app's manager tabs (e.g. Presets Manager) when DesignOps shows it as a tab.
 **Copy link** drops `?theme`, so a link copied inside DesignOps opens in
 the recipient's own theme.
 
+## Use inside Cognio DesignOps
+
+DesignOps (`fast-fish-react-app`) shows this page in a tab of its own:
+**Tools → Control Driver Library**. It loads the live site,
+`https://drivers.symetrix.co/`, in a locked-down webview. Anything on this list
+is a contract with DesignOps, so changing it needs a matching DesignOps change.
+
+**Address.** DesignOps opens
+`https://drivers.symetrix.co/?theme=dark&analytics=granted` (or
+`&analytics=denied`):
+
+- `theme=dark` gives the page the DesignOps look (see **Dark mode** above).
+- `analytics` is the user's **Enable usage analytics** setting in DesignOps.
+  The page uses it instead of its consent banner (see **Analytics and
+  consent** below).
+
+**Downloads are imported automatically.** Clicking **Download** saves the
+`.cogdriver` to a temporary folder, imports it into the open site, and deletes
+the folder. The driver then appears in the Site View toolkit under Managed
+Devices, and the tab stays on the library.
+
+- DesignOps imports only links under
+  `https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/`.
+  Any other `.cogdriver` link is refused, so download links must keep that
+  shape.
+- Inside DesignOps the page adds `?version=<release>` to each download link.
+  DesignOps records that version with the imported driver, which is what lets
+  the page offer an **Update** later.
+
+**Installed and Update buttons.** DesignOps tells the page which drivers are in
+the open site's toolkit. It does this when the page loads, and again whenever
+the toolkit changes: after an import, after removing a driver from the
+toolkit, or after opening another site.
+
+- It sets `window.cognioInstalledDrivers` to
+  `{ "<cogdriverId>": "<library version>" | null }` and dispatches a
+  `cognio:installed-drivers` event. `null` means the driver was imported from a
+  file, so its version is unknown.
+- The page matches those ids against each driver's `cogdriverId` in
+  `index.json`, the id inside its `.cogdriver`. That id stays the same across
+  releases of a driver.
+- A driver in the toolkit shows **Installed**, with its version underneath. If
+  the library has a newer release than the one installed, it shows **Update**
+  instead.
+- Removing a driver from the toolkit turns its card back to **Download**.
+- The page swaps only the buttons, so open release notes and the scroll
+  position are kept.
+- In an ordinary browser `window.cognioInstalledDrivers` is never set, and every
+  card shows **Download** with a plain link.
+
+**Links that leave the library**, such as **Manufacturer product page**, open
+in the user's browser rather than in the DesignOps tab.
+
 ## Analytics and consent
 
 The page reports to Google Analytics 4 (measurement ID `G-99Z52XH46H`) using
@@ -63,6 +116,19 @@ Consent Mode v2:
   Outbound clicks stay on so that "Manufacturer product page" clicks are still
   tracked.
 
+**Inside Cognio DesignOps** the page is opened with `?analytics=granted` or
+`?analytics=denied`, from the app's **Enable usage analytics** setting:
+
+- The page uses that answer instead of asking. The banner and the **Cookie
+  settings** link are hidden, because the setting is changed in DesignOps.
+- With `denied`, the Google tag isn't loaded at all. Nothing is sent to Google,
+  not even Consent Mode's cookieless pings, and any earlier GA cookies are
+  removed.
+- The answer isn't saved by the page, so a changed setting applies the next
+  time the tab opens.
+- GPC still overrides `granted`. Without the parameter, the page behaves as
+  described above.
+
 The banner and footer link to the Symetrix privacy policy, set by `PRIVACY_URL`
 in `index.html`.
 
@@ -85,6 +151,9 @@ in `index.html`.
   also carry `productUrl`, a link to the manufacturer's product page for the
   3rd-party device, present only when the driver author filled it in; the card
   renders it as a "Manufacturer product page" link.
+  Each entry also carries `cogdriverId`, the id inside the driver's
+  `.cogdriver`, which Cognio DesignOps uses to show **Installed** / **Update**
+  (see **Use inside Cognio DesignOps**).
   Each entry also carries `releaseNotes` — the driver's version history,
   newest first, as `[{ "version": "1.0.1", "date": "2026-12-01", "notes": ["…"] }, …]`.
   The card shows it as a collapsible **Release notes** section with each
