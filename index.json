@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-02T23:41:59.684Z",
-  "sourceCommit": "8a31b3b4f745806cb931837103a977f3a31d755d",
+  "generatedAt": "2026-12-03T20:02:59.353Z",
+  "sourceCommit": "1eb888a860148647722eb2bd49ab5dba1060faa8",
   "count": 48,
   "drivers": [
     {
+      "cogdriverId": "c26c16a8-51f0-45d0-acdd-0b24b16ef782",
       "brand": "AREC",
       "product": "Media Station",
       "version": "1.0.1",
@@ -38,6 +39,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/AREC/AREC.png"
     },
     {
+      "cogdriverId": "e00394bc-95da-43ce-9095-cd59944a6899",
       "brand": "Audinate",
       "product": "DDM",
       "version": "1.0.1",
@@ -72,6 +74,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audinate/Audinate.png"
     },
     {
+      "cogdriverId": "124cb59f-4395-4d51-9b12-4d9d0c9e7dc6",
       "brand": "Audio-Technica",
       "product": "ATND1061",
       "version": "1.0.2",
@@ -119,6 +122,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/Audio-Technica.png"
     },
     {
+      "cogdriverId": "9141934c-2026-4e10-a232-c0bbf1ac1c2c",
       "brand": "Audio-Technica",
       "product": "System 20",
       "version": "1.0.0",
@@ -146,6 +150,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Audio-Technica/Audio-Technica.png"
     },
     {
+      "cogdriverId": "a0dd5ee9-fe55-458e-8058-2fcb9aa2e665",
       "brand": "AVPro Global Holdings",
       "product": "ConferX Matrix Switcher",
       "version": "1.0.0",
@@ -173,6 +178,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/AVPro Global Holdings/AVPro Global Holdings.png"
     },
     {
+      "cogdriverId": "7871d9b4-5801-4c59-a4d9-daeab67febef",
       "brand": "BirdDog",
       "product": "BD4KHDMI",
       "version": "1.0.1",
@@ -207,6 +213,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/BirdDog.png"
     },
     {
+      "cogdriverId": "13a2b765-d48a-4c94-a97d-e5184df0cdd0",
       "brand": "BirdDog",
       "product": "P400 PTZ Camera",
       "version": "1.0.0",
@@ -234,6 +241,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BirdDog/BirdDog.png"
     },
     {
+      "cogdriverId": "14dff84d-7385-48f3-bb37-ee1ae9b9599e",
       "brand": "Bitfocus",
       "product": "Companion",
       "version": "1.0.2",
@@ -276,6 +284,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Bitfocus/Bitfocus.png"
     },
     {
+      "cogdriverId": "3ab5afee-7c4c-446a-b382-a3e2dfd6427c",
       "brand": "Blackmagic",
       "product": "Videohub 10x10",
       "version": "1.0.0",
@@ -303,6 +312,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Blackmagic/Blackmagic.png"
     },
     {
+      "cogdriverId": "82c9ebd3-7ac6-4ded-8b69-e7c298106001",
       "brand": "Bolin",
       "product": "PTZ Camera",
       "version": "1.0.1",
@@ -338,6 +348,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Bolin/Bolin.png"
     },
     {
+      "cogdriverId": "da8fe0cc-65d0-45eb-aba3-f66ce6a22743",
       "brand": "BZBGear",
       "product": "BG-4K-VP44",
       "version": "1.0.1",
@@ -372,6 +383,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BZBGear/BZBGear.png"
     },
     {
+      "cogdriverId": "f68c729f-449a-459c-b43c-8d0c656d58e8",
       "brand": "BZBGear",
       "product": "BG-ADAMO-4K",
       "version": "1.0.1",
@@ -406,6 +418,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/BZBGear/BZBGear.png"
     },
     {
+      "cogdriverId": "5f8a7699-3bbd-4466-ad96-5d78fccd773d",
       "brand": "Canon",
       "product": "PTZ Cameras Control",
       "version": "1.0.0",
@@ -433,6 +446,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Canon/Canon.png"
     },
     {
+      "cogdriverId": "dcce6ab7-8b04-40b5-82a4-3fdc9337ff37",
       "brand": "Datavideo",
       "product": "PTZ Camera",
       "version": "1.0.1",
@@ -467,6 +481,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Datavideo/Datavideo.png"
     },
     {
+      "cogdriverId": "02000144-881e-4088-9f55-8247e9d8002b",
       "brand": "Datavideo",
       "product": "PTZ Camera Auto Tracking",
       "version": "1.0.1",
@@ -502,6 +517,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Datavideo/Datavideo.png"
     },
     {
+      "cogdriverId": "5d745c1d-2f07-4817-b2ea-073faca77ed1",
       "brand": "Epson",
       "product": "Projector",
       "version": "1.0.1",
@@ -536,6 +552,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Epson/Epson.png"
     },
     {
+      "cogdriverId": "5990c097-4e06-4b71-a352-16fd0a5a3f8a",
       "brand": "Genelec",
       "product": "Smart IP Speaker",
       "version": "1.0.1",
@@ -570,6 +587,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Genelec/Genelec.png"
     },
     {
+      "cogdriverId": "5010252b-650e-4572-beb7-5279ea0f6ff1",
       "brand": "Global Cache",
       "product": "IP2CC",
       "version": "1.0.1",
@@ -604,6 +622,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Global-Cache/Global-Cache.png"
     },
     {
+      "cogdriverId": "e9b2da3c-7034-4e46-8c53-edbb0fd41598",
       "brand": "Global Cache",
       "product": "iTach IP2IR",
       "version": "1.0.0",
@@ -631,6 +650,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Global-Cache/Global-Cache.png"
     },
     {
+      "cogdriverId": "a1a2ed2e-8476-43b3-82bf-f7cb5245f2bf",
       "brand": "Inogeni",
       "product": "CAM Series",
       "version": "1.0.2",
@@ -672,6 +692,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Inogeni/Inogeni.png"
     },
     {
+      "cogdriverId": "802adaff-984a-4716-80a9-b82779090f57",
       "brand": "Kramer",
       "product": "VS-66N",
       "version": "1.0.0",
@@ -699,6 +720,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Kramer/Kramer.png"
     },
     {
+      "cogdriverId": "6d0f9beb-35d8-4585-bab5-83175cc5ff89",
       "brand": "Lab Gruppen",
       "product": "D Series Amplifier",
       "version": "1.0.1",
@@ -733,6 +755,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Lab Gruppen/Lab Gruppen.png"
     },
     {
+      "cogdriverId": "21029673-8e50-440d-8b19-777bf8958f4d",
       "brand": "LEA Professional",
       "product": "Dante Connect",
       "version": "1.0.0",
@@ -765,6 +788,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/LEA Professional.png"
     },
     {
+      "cogdriverId": "abddd9ba-5062-4755-afda-5040401536a1",
       "brand": "LEA Professional",
       "product": "Network Connect",
       "version": "1.0.0",
@@ -796,6 +820,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/LEA Professional/LEA Professional.png"
     },
     {
+      "cogdriverId": "0fb43d03-a037-48bb-a143-1c7115590f6e",
       "brand": "Minrray",
       "product": "PTZ Cameras Control",
       "version": "1.0.0",
@@ -823,6 +848,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Minrray/Minrray.png"
     },
     {
+      "cogdriverId": "5e31dcfa-d465-40ab-b60a-0e03355993fd",
       "brand": "MuxLab",
       "product": "Muximus Network Controller",
       "version": "1.0.0",
@@ -850,6 +876,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/MuxLab/MuxLab.png"
     },
     {
+      "cogdriverId": "5a2dc774-ef12-4b4b-abad-d3327ca5936b",
       "brand": "NETIO",
       "product": "PDU",
       "version": "1.0.2",
@@ -900,6 +927,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/NETIO/NETIO.png"
     },
     {
+      "cogdriverId": "eda887c8-753f-4411-a5f9-a0266f2ad890",
       "brand": "Netvio",
       "product": "4x4 Video Matrix",
       "version": "1.0.1",
@@ -934,6 +962,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Netvio/Netvio.png"
     },
     {
+      "cogdriverId": "7a688fb5-9391-41ad-a02a-6195c2c212ae",
       "brand": "Other",
       "product": "Generic Display",
       "version": "1.0.0",
@@ -959,6 +988,7 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/Generic Display/Other-Generic-Display.png"
     },
     {
+      "cogdriverId": "fbf40138-0e49-4077-aa20-745176498a5a",
       "brand": "Panasonic",
       "product": "PTZ Cameras Control",
       "version": "1.0.0",
@@ -986,6 +1016,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Panasonic/Panasonic.png"
     },
     {
+      "cogdriverId": "7c1a54cd-0edf-4df7-9868-a30278321a30",
       "brand": "PJLINK",
       "product": "Projector",
       "version": "1.0.1",
@@ -1018,6 +1049,7 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/PJ Link/PJ-Link.png"
     },
     {
+      "cogdriverId": "dd56c70f-5aad-4d86-b913-9d2cacf714aa",
       "brand": "Powersoft",
       "product": "Mezzo",
       "version": "1.0.1",
@@ -1053,6 +1085,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Powersoft/Powersoft.png"
     },
     {
+      "cogdriverId": "892fcf03-0d79-4cab-9347-316d60222d06",
       "brand": "Renkus-Heinz",
       "product": "Iconyx",
       "version": "1.0.1",
@@ -1087,6 +1120,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Renkus-Heinz/Renkus-Heinz.png"
     },
     {
+      "cogdriverId": "a2212f06-787d-47c0-8b4d-787891bbb334",
       "brand": "Roku",
       "product": "Remote Control",
       "version": "1.0.0",
@@ -1114,6 +1148,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Roku/Roku.png"
     },
     {
+      "cogdriverId": "2282b390-0d15-4531-8895-e38a3a3159f4",
       "brand": "Samsung",
       "product": "Commercial Displays",
       "version": "1.0.0",
@@ -1141,6 +1176,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Samsung/Samsung.png"
     },
     {
+      "cogdriverId": "5f7a9581-e442-4362-bf00-10bbd10b1a3f",
       "brand": "Sennheiser",
       "product": "EW-DX",
       "version": "1.0.1",
@@ -1176,6 +1212,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Sennheiser.png"
     },
     {
+      "cogdriverId": "5a9986c8-2154-44bc-bc1d-63f31b1743fc",
       "brand": "Sennheiser",
       "product": "TCC-M",
       "version": "1.0.1",
@@ -1210,6 +1247,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Sennheiser.png"
     },
     {
+      "cogdriverId": "cb8a2b7c-57a6-4951-944c-cea2e3f23fa4",
       "brand": "Sennheiser",
       "product": "TCC2",
       "version": "1.0.0",
@@ -1237,6 +1275,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Sennheiser.png"
     },
     {
+      "cogdriverId": "e8e4db61-ea67-422e-9219-c22cfcb4b44a",
       "brand": "Shure",
       "product": "MXA310",
       "version": "1.0.0",
@@ -1264,6 +1303,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/Shure.png"
     },
     {
+      "cogdriverId": "50d94fa0-4adb-4a5c-b8c2-431d557c06ab",
       "brand": "Shure",
       "product": "MXA920",
       "version": "1.0.0",
@@ -1291,6 +1331,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/Shure.png"
     },
     {
+      "cogdriverId": "2ee0fbd3-f9fe-432d-9700-9ac3c423866b",
       "brand": "Shure",
       "product": "ULXD4Q",
       "version": "1.0.2",
@@ -1334,6 +1375,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/Shure.png"
     },
     {
+      "cogdriverId": "a602e386-c9a5-4b31-88fc-45f4da3dad71",
       "brand": "Soundtrack Your Brand",
       "product": "Sound Zone",
       "version": "1.0.0",
@@ -1361,6 +1403,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Soundtrack Your Brand/Soundtrack Your Brand.png"
     },
     {
+      "cogdriverId": "ff630d93-e96b-4b66-90ba-75ca32203db8",
       "brand": "Symetrix",
       "product": "Composer DSP",
       "version": "1.0.0",
@@ -1393,6 +1436,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Symetrix/Symetrix.png"
     },
     {
+      "cogdriverId": "c9a9ab07-a1a9-4411-b027-9f7d56bdd5db",
       "brand": "Synaccess",
       "product": "NP-05B",
       "version": "1.0.0",
@@ -1420,6 +1464,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Synaccess/Synaccess.png"
     },
     {
+      "cogdriverId": "4cf40b78-a317-4e3c-a728-f7ee33b34150",
       "brand": "Visionary Solutions",
       "product": "Duet-5200-5100-Decoders",
       "version": "1.0.0",
@@ -1447,6 +1492,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Visionary Solutions.png"
     },
     {
+      "cogdriverId": "dd2e2fcf-af97-43a4-bcc9-f3f8f077bd17",
       "brand": "Visionary Solutions",
       "product": "Duet-5200-Encoder",
       "version": "1.0.0",
@@ -1477,6 +1523,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visionary Solutions/Visionary Solutions.png"
     },
     {
+      "cogdriverId": "7565388e-4133-4275-b467-92f60812425f",
       "brand": "Visual Productions",
       "product": "CueCore2",
       "version": "1.0.0",
@@ -1504,6 +1551,7 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Visual Productions/Visual Productions.png"
     },
     {
+      "cogdriverId": "704d884b-65d6-4087-b3ca-9493074ccd4e",
       "brand": "vMix",
       "product": "vMix",
       "version": "1.0.0",
