@@ -142,10 +142,10 @@
   }
   /* Dark: the Cognio DesignOps palette (primaryTheme.ts in fast-fish-react-app),
      laid out like its manager tabs (e.g. Presets Manager): flat moduleBlack
-     panels on the subNavBlueGrey view, 4px corners, accentBlue actions. */
+     panels on the socketGrey view, 4px corners, accentBlue actions. */
   :root[data-theme="dark"] {
     color-scheme: dark;
-    --bg: #212a33;            /* base.subNavBlueGrey: view background */
+    --bg: #484c52;            /* base.socketGrey: view background */
     --panel: #24282c;         /* base.moduleBlack: manager group panels */
     --ink: #ffffff;           /* text.primary */
     --ink-2: rgba(255, 255, 255, .75);
@@ -437,6 +437,10 @@
   /* ---- Dark: match a Cognio DesignOps manager tab ----
      Header reads like the app's ManagerViewText (uppercase title, no bar);
      primary buttons follow the theme's contained-primary MuiButton. */
+  /* Text that sits on the socketGrey view rather than a panel needs more than
+     white 50% to stay readable. */
+  :root[data-theme="dark"] .results-head .count,
+  :root[data-theme="dark"] footer.site { color: var(--ink-2); }
   :root[data-theme="dark"] body { font-family: Roboto, Arial, Helvetica, sans-serif; }
   :root[data-theme="dark"] header.site {
     background: transparent; border-bottom: 0; padding-top: 25px; padding-bottom: 0;
