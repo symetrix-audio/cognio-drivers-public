@@ -39,6 +39,8 @@ Driver Library**).
 - **Analytics follow your DesignOps setting.** The page doesn't show a cookie
   banner in DesignOps. It uses your **Enable usage analytics** setting instead
   (see below).
+- The page leaves out its own heading, since the DesignOps tab is already
+  titled Control Driver Library.
 - Links to other websites open in your web browser.
 
 ## Analytics and privacy
