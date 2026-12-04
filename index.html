@@ -91,11 +91,15 @@
   page as a tab with ?theme=dark so it matches its other tabs). Otherwise the
   page follows the OS setting, and is light when the OS states no preference.
   Runs before the styles so the page never flashes the wrong theme.
+  ?app=designops marks the DesignOps tab, whose own tab title already names
+  the library, so the page drops its heading there.
 -->
 <script>
   (function () {
-    var forced = new URLSearchParams(location.search).get("theme");
+    var params = new URLSearchParams(location.search);
     var root = document.documentElement;
+    if (params.get("app") === "designops") root.setAttribute("data-app", "designops");
+    var forced = params.get("theme");
     if (forced === "dark" || forced === "light") {
       root.setAttribute("data-theme", forced);
       return;
@@ -453,6 +457,7 @@
     font-family: Arial, sans-serif; font-size: 14px; color: var(--ink);
   }
   :root[data-theme="dark"] .layout { padding-top: 25px; }
+  :root[data-app="designops"] header.site { display: none; }
   :root[data-theme="dark"] .search::placeholder { color: var(--muted); }
   :root[data-theme="dark"] .search:focus { outline: 2px solid var(--accent); border-color: var(--line); }
   :root[data-theme="dark"] .filter-group h2 { font-size: 13px; letter-spacing: .23px; }
@@ -1106,9 +1111,11 @@
     if (!a) return;
     e.preventDefault();
     var id = a.getAttribute("href").slice(1);
-    // Drop ?theme so a link copied inside DesignOps doesn't force dark on others.
+    // Drop ?theme and ?app so a link copied inside DesignOps doesn't force dark
+    // or hide the heading for others.
     var u = new URL(location.href);
     u.searchParams.delete("theme");
+    u.searchParams.delete("app");
     u.hash = id;
     var url = u.toString();
     history.replaceState(null, "", "#" + id);
