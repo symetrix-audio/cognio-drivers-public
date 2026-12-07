@@ -573,6 +573,9 @@
   // group heading. Manufacturer + Category + Validation mirror the Symetrix
   // Control Library's three-facet sidebar.
   var FACETS = [
+    // Inside Cognio DesignOps only: the open site's drivers, by the state their button shows. Both
+    // options always list (a 0 count included), in this order. `get` computes the value.
+    { id: "site",     key: "site",     label: "In This Site", get: siteState, options: ["installed", "update"], appOnly: true },
     { id: "brand",    key: "brand",    label: "Manufacturer" },
     { id: "category", key: "category", label: "Category" },
     { id: "tested",   key: "tested",   label: "Validation" },
@@ -580,6 +583,8 @@
     // noise, so Author only appears once a second kind of author is published.
     { id: "author",   key: "author",   label: "Author", minOptions: 2 }
   ];
+
+  var SITE_LABEL = { "installed": "Installed", "update": "Update available" };
 
   // Public labels for the `author` values (who wrote the driver).
   var AUTHOR_LABEL = {
@@ -617,7 +622,7 @@
   var state = {
     all: [],                                   // every driver from index.json
     search: "",
-    selected: { brand: new Set(), category: new Set(), tested: new Set(), author: new Set() }
+    selected: { site: new Set(), brand: new Set(), category: new Set(), tested: new Set(), author: new Set() }
   };
 
   var elFilters = document.getElementById("filters");
@@ -673,10 +678,15 @@
     });
 
   // ---- filters ----
-  function optionsFor(key) {
+  function facetValue(facet, d) {
+    return facet.get ? facet.get(d) : d[facet.key];
+  }
+
+  function optionsFor(facet) {
+    var key = facet.key;
     var counts = {};
     state.all.forEach(function (d) {
-      var v = d[key];
+      var v = facetValue(facet, d);
       if (v == null || v === "") return;
       counts[v] = (counts[v] || 0) + 1;
     });
@@ -685,6 +695,9 @@
     var rank = key === "tested"
       ? function (v) { var i = TESTED_HELP.map(function (r) { return r[0]; }).indexOf(v); return i < 0 ? 99 : i; }
       : null;
+    if (facet.options) {
+      return facet.options.map(function (v) { return { value: v, count: counts[v] || 0 }; });
+    }
     return Object.keys(counts).sort(function (a, b) {
       return rank ? (rank(a) - rank(b)) || a.localeCompare(b) : a.localeCompare(b);
     }).map(function (v) { return { value: v, count: counts[v] }; });
@@ -693,7 +706,8 @@
   function buildFilters() {
     elFilters.innerHTML = "";
     FACETS.forEach(function (facet) {
-      var opts = optionsFor(facet.key);
+      if (facet.appOnly && !window.cognioInstalledDrivers) return;
+      var opts = optionsFor(facet);
       if (opts.length < (facet.minOptions || 1)) return; // hide a facet with too little data
       var group = document.createElement("div");
       group.className = "filter-group";
@@ -709,6 +723,7 @@
       opts.forEach(function (o) {
         var display = facet.key === "tested" ? (TESTED_LABEL[o.value] || o.value)
           : facet.key === "author" ? (AUTHOR_LABEL[o.value] || o.value)
+          : facet.key === "site" ? (SITE_LABEL[o.value] || o.value)
           : o.value;
         list.appendChild(makeRow(facet, o.value, display, o.count));
       });
@@ -767,7 +782,7 @@
     for (var i = 0; i < FACETS.length; i++) {
       var f = FACETS[i];
       var set = state.selected[f.id];
-      if (set.size && !set.has(d[f.key])) return false;   // AND across groups
+      if (set.size && !set.has(facetValue(f, d))) return false;   // AND across groups
     }
     if (state.search) {
       var hay = (d.brand + " " + d.product + " " + (d.description || "")).toLowerCase();
@@ -904,17 +919,25 @@
     return false;
   }
 
+  // "installed" or "update" for a driver the open site has, null for one it doesn't. A driver
+  // imported from a file rather than from here has no version, so it can only show as installed,
+  // never as out of date.
+  function siteState(d) {
+    var installed = installedVersion(d);
+    if (installed === undefined) return null;
+    return installed && d.version && versionLess(installed, d.version) ? "update" : "installed";
+  }
+
   function downloadHtml(d) {
     if (!d.downloadUrl) return "";
     var fileName = String(d.path || d.downloadUrl).split("/").pop() || "driver.cogdriver";
     var installed = installedVersion(d);
-    // A driver imported from a file rather than from here has no version, so it
-    // can only show as installed, never as out of date.
-    if (installed !== undefined && !(installed && d.version && versionLess(installed, d.version))) {
+    var site = siteState(d);
+    if (site === "installed") {
       return '<span class="dl installed" aria-disabled="true">Installed</span>' +
         (installed ? '<span class="dl-note">v' + esc(installed) + '</span>' : "");
     }
-    var update = installed !== undefined;
+    var update = site === "update";
     // DesignOps records ?version with the import, which is what lets this page
     // offer an Update later. Elsewhere the link stays plain.
     var href = window.cognioInstalledDrivers && d.version
@@ -942,7 +965,12 @@
       side.insertAdjacentHTML("afterbegin", downloadHtml(d));
     });
   }
-  window.addEventListener("cognio:installed-drivers", refreshDownloads);
+  // The In This Site filter appears with the first list and its counts follow every change. While
+  // it's in use the matching drivers change too, so re-render; otherwise only swap the buttons.
+  window.addEventListener("cognio:installed-drivers", function () {
+    buildFilters();
+    if (state.selected.site.size) render(); else refreshDownloads();
+  });
 
   // ---- lightbox ----
   var elLightbox = document.getElementById("lightbox");

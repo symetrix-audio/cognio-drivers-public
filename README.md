@@ -36,6 +36,9 @@ Driver Library**).
   this, DesignOps tells the page which drivers the open site has and which
   release each came from. That information stays on your computer; the page
   doesn't send it anywhere.
+- **Filter by what your site has.** An **In This Site** filter, above the
+  others, shows only the drivers that are **Installed** or have an **Update
+  available**. It only appears in DesignOps.
 - **Analytics follow your DesignOps setting.** The page doesn't show a cookie
   banner in DesignOps. It uses your **Enable usage analytics** setting instead
   (see below).
