@@ -123,6 +123,9 @@
     --accent-hover: #08528f;
     --accent-ink: #ffffff;
     --accent-glow: rgba(10, 102, 194, .28);
+    --update: #1c6b3a;
+    --update-hover: #155330;
+    --update-ink: #ffffff;
     --check: var(--accent);
     --chip: #eef2f6;
     --head-bg: #2b3947;
@@ -159,6 +162,9 @@
     --accent-hover: #1495ac;  /* actions.accentDarkBlue */
     --accent-ink: #212a33;
     --accent-glow: rgba(85, 225, 249, .3);
+    --update: #3bf8b0;        /* alerts.green */
+    --update-hover: #11cc93;  /* alerts.darkGreen */
+    --update-ink: #212a33;
     --check: #3bf8b0;         /* alerts.green: checked checkbox/radio */
     --chip: rgba(255, 255, 255, .1);
     --head-bg: #323a42;       /* base.primaryGrey */
@@ -397,6 +403,10 @@
   }
   .dl:hover { background: var(--accent-hover); }
   /* Inside Cognio DesignOps only: a driver the open site already has. */
+  /* Inside Cognio DesignOps only: a newer version of a driver the open site has. Its own color, so
+     it doesn't read as one more Download. */
+  .dl.update { background: var(--update); color: var(--update-ink); }
+  .dl.update:hover { background: var(--update-hover); }
   .dl.installed, .dl.installed:hover {
     background: transparent; color: var(--muted);
     box-shadow: inset 0 0 0 1px var(--line); cursor: default;
@@ -469,6 +479,8 @@
     border: 1px solid var(--accent);
   }
   :root[data-theme="dark"] .dl:hover { border-color: var(--accent-hover); }
+  :root[data-theme="dark"] .dl.update { border-color: var(--update); }
+  :root[data-theme="dark"] .dl.update:hover { border-color: var(--update-hover); }
   :root[data-theme="dark"] .dl.installed { border-color: var(--line); box-shadow: none; }
   /* Outlined button: white outline, dims on hover. */
   :root[data-theme="dark"] .consent-actions .decline {
@@ -910,7 +922,7 @@
       : d.downloadUrl;
     // data-* attributes feed the GA4 file_download event (see the click
     // handler below), so downloads report by brand / product / version.
-    return '<a class="dl" href="' + esc(href) + '" download="' + esc(fileName) +
+    return '<a class="dl' + (update ? ' update' : '') + '" href="' + esc(href) + '" download="' + esc(fileName) +
       '" rel="noopener" data-brand="' + esc(d.brand) + '" data-product="' + esc(d.product) +
       '" data-version="' + esc(d.version) + '"' +
       (update ? ' title="Update from v' + esc(installed) + ' to v' + esc(d.version) + '"' : "") +
