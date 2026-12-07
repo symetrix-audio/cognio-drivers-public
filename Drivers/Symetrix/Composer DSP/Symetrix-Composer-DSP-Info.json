@@ -1,7 +1,7 @@
 {
   "brand": "Symetrix",
   "product": "Composer DSP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minVersion": "1.1.1",
   "description": "Controls faders, buttons, selectors and presets, and shows meters and LEDs, on a Symetrix Composer DSP (Radius NX, Prism, Edge, Solus NX) over the Symetrix Control Protocol. Each control's Composer control number is typed into the box beside it.",
   "category": "Control",
@@ -14,6 +14,13 @@
     "Solus NX"
   ],
   "releaseNotes": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-07",
+      "notes": [
+        "Updated logo."
+      ]
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-01",

@@ -1,0 +1,14 @@
+{
+  "brand": "Infobit",
+  "product": "iSwitch 501 HD",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls an Infobit iSwitch 501 HD presentation switcher: select one of 5 video sources or auto switching, choose the audio source and output audio, master volume and mute, reboot, and save or recall 4 presets.",
+  "category": "Video",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    { "version": "1.0.0", "date": "2026-12-07", "notes": ["Initial release."] }
+  ]
+}

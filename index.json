@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T20:02:59.353Z",
-  "sourceCommit": "1eb888a860148647722eb2bd49ab5dba1060faa8",
-  "count": 48,
+  "generatedAt": "2026-12-07T21:21:10.535Z",
+  "sourceCommit": "82e81c7cc7e027c3dfef3bbeaf8d4f705d37fdac",
+  "count": 52,
   "drivers": [
     {
       "cogdriverId": "c26c16a8-51f0-45d0-acdd-0b24b16ef782",
@@ -650,6 +650,62 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Global-Cache/Global-Cache.png"
     },
     {
+      "cogdriverId": "450f4a4a-5916-4f30-a9ce-de009939e78c",
+      "brand": "Infobit",
+      "product": "iMatrix H88AM",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls an Infobit iMatrix H88AM 8x8 HDMI matrix switcher: route any of 8 inputs to each of 8 outputs, with routing feedback, and save or recall 6 presets.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Infobit/iMatrix H88AM/Infobit-iMatrix-H88AM.cogdriver",
+      "infoPath": "Drivers/Infobit/iMatrix H88AM/Infobit-iMatrix-H88AM-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Infobit/iMatrix H88AM/Infobit-iMatrix-H88AM.cogdriver",
+      "screenshotPath": "Drivers/Infobit/iMatrix H88AM/Infobit-iMatrix-H88AM.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Infobit/iMatrix H88AM/Infobit-iMatrix-H88AM.png",
+      "brandLogoPath": "Drivers/Infobit/Infobit.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Infobit/Infobit.png"
+    },
+    {
+      "cogdriverId": "135be830-7293-482b-b9ed-37f67dee6382",
+      "brand": "Infobit",
+      "product": "iSwitch 501 HD",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls an Infobit iSwitch 501 HD presentation switcher: select one of 5 video sources or auto switching, choose the audio source and output audio, master volume and mute, reboot, and save or recall 4 presets.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Infobit/iSwitch 501 HD/Infobit-iSwitch-501-HD.cogdriver",
+      "infoPath": "Drivers/Infobit/iSwitch 501 HD/Infobit-iSwitch-501-HD-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Infobit/iSwitch 501 HD/Infobit-iSwitch-501-HD.cogdriver",
+      "screenshotPath": "Drivers/Infobit/iSwitch 501 HD/Infobit-iSwitch-501-HD.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Infobit/iSwitch 501 HD/Infobit-iSwitch-501-HD.png",
+      "brandLogoPath": "Drivers/Infobit/Infobit.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Infobit/Infobit.png"
+    },
+    {
       "cogdriverId": "a1a2ed2e-8476-43b3-82bf-f7cb5245f2bf",
       "brand": "Inogeni",
       "product": "CAM Series",
@@ -1016,6 +1072,34 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Panasonic/Panasonic.png"
     },
     {
+      "cogdriverId": "4c03c075-81f9-4d4d-bc2e-f0772ac872c0",
+      "brand": "Philips",
+      "product": "Hue RGB Lights",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Managed device driver for Philips Hue colour lights through a Hue Bridge (HTTP, Hue API v1): all lights on and off, four colour presets, and hue, saturation and brightness for every light on the bridge, with bridge discovery and pairing.",
+      "category": "Lighting",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Philips/Hue RGB Lights/Philips-Hue-RGB-Lights.cogdriver",
+      "infoPath": "Drivers/Philips/Hue RGB Lights/Philips-Hue-RGB-Lights-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Philips/Hue RGB Lights/Philips-Hue-RGB-Lights.cogdriver",
+      "screenshotPath": "Drivers/Philips/Hue RGB Lights/Philips-Hue-RGB-Lights.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Philips/Hue RGB Lights/Philips-Hue-RGB-Lights.png",
+      "brandLogoPath": "Drivers/Philips/Philips.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Philips/Philips.png"
+    },
+    {
       "cogdriverId": "7c1a54cd-0edf-4df7-9868-a30278321a30",
       "brand": "PJLINK",
       "product": "Projector",
@@ -1208,6 +1292,34 @@
       "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/EW-DX/Sennheiser-EW-DX.cogdriver",
       "screenshotPath": "Drivers/Sennheiser/EW-DX/Sennheiser-EW-DX.png",
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/EW-DX/Sennheiser-EW-DX.png",
+      "brandLogoPath": "Drivers/Sennheiser/Sennheiser.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Sennheiser.png"
+    },
+    {
+      "cogdriverId": "7ae325b9-7265-4ecd-b158-c91249ecc638",
+      "brand": "Sennheiser",
+      "product": "Mobile Connect",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Audience mic moderation (mute, enable, queue, next speaker, clear speakers, speaker count), channel name, enabled and hidden settings and channel PINs for Sennheiser MobileConnect stations, through the MobileConnect Manager REST API (HTTPS, API v3.0).",
+      "category": "I/O",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Sennheiser/Mobile Connect/Sennheiser-Mobile-Connect.cogdriver",
+      "infoPath": "Drivers/Sennheiser/Mobile Connect/Sennheiser-Mobile-Connect-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Mobile Connect/Sennheiser-Mobile-Connect.cogdriver",
+      "screenshotPath": "Drivers/Sennheiser/Mobile Connect/Sennheiser-Mobile-Connect.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Mobile Connect/Sennheiser-Mobile-Connect.png",
       "brandLogoPath": "Drivers/Sennheiser/Sennheiser.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sennheiser/Sennheiser.png"
     },
@@ -1406,7 +1518,7 @@
       "cogdriverId": "ff630d93-e96b-4b66-90ba-75ca32203db8",
       "brand": "Symetrix",
       "product": "Composer DSP",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minVersion": "1.1.1",
       "description": "Controls faders, buttons, selectors and presets, and shows meters and LEDs, on a Symetrix Composer DSP (Radius NX, Prism, Edge, Solus NX) over the Symetrix Control Protocol. Each control's Composer control number is typed into the box beside it.",
       "category": "Control",
@@ -1419,6 +1531,13 @@
         "Solus NX"
       ],
       "releaseNotes": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-07",
+          "notes": [
+            "Updated logo."
+          ]
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-01",
