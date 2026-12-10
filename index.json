@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T21:21:10.535Z",
-  "sourceCommit": "82e81c7cc7e027c3dfef3bbeaf8d4f705d37fdac",
-  "count": 52,
+  "generatedAt": "2026-12-10T19:14:02.951Z",
+  "sourceCommit": "622fa81a2d94b1bd44804e14f55634c8a737afb2",
+  "count": 57,
   "drivers": [
     {
       "cogdriverId": "c26c16a8-51f0-45d0-acdd-0b24b16ef782",
@@ -446,6 +446,37 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Canon/Canon.png"
     },
     {
+      "cogdriverId": "2e6d92f2-6fff-4056-8927-f0fc4e35e173",
+      "brand": "Dataprobe",
+      "product": "IPIO Network Controller",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Relay control and input status for the Dataprobe iPIO-8 and iPIO-16 network I/O controllers (8 or 16 inputs and relays, picked with Model) over the DxP protocol, with logic pins for each input and relay.",
+      "category": "I/O",
+      "tested": "hardware",
+      "author": "symetrix",
+      "otherSupportedProducts": [
+        "iPIO-16"
+      ],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Dataprobe/IPIO Network Controller/Dataprobe-IPIO-Network-Controller.cogdriver",
+      "infoPath": "Drivers/Dataprobe/IPIO Network Controller/Dataprobe-IPIO-Network-Controller-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Dataprobe/IPIO Network Controller/Dataprobe-IPIO-Network-Controller.cogdriver",
+      "productUrl": "https://www.dataprobe.com/products/gpio-managers",
+      "screenshotPath": "Drivers/Dataprobe/IPIO Network Controller/Dataprobe-IPIO-Network-Controller.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Dataprobe/IPIO Network Controller/Dataprobe-IPIO-Network-Controller.png",
+      "brandLogoPath": "Drivers/Dataprobe/Dataprobe.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Dataprobe/Dataprobe.png"
+    },
+    {
       "cogdriverId": "dcce6ab7-8b04-40b5-82a4-3fdc9337ff37",
       "brand": "Datavideo",
       "product": "PTZ Camera",
@@ -593,7 +624,7 @@
       "version": "1.0.1",
       "minVersion": "1.1.1",
       "description": "Managed device driver for the Global Cache IP2CC.",
-      "category": "I/O",
+      "category": "Control",
       "tested": "hardware",
       "author": "symetrix",
       "otherSupportedProducts": [],
@@ -1100,6 +1131,34 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Philips/Philips.png"
     },
     {
+      "cogdriverId": "e4bc9443-0eaf-4ef4-bfce-7d8f12b1661a",
+      "brand": "Philips",
+      "product": "Professional Displays",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Managed device driver for Philips professional displays (B, C, D, E, P, QE and T series) over SICP (TCP 5000): power, input source, volume, mute and brightness, with the source list chosen per series or read from the display.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Philips/Professional Displays/Philips-Professional-Displays.cogdriver",
+      "infoPath": "Drivers/Philips/Professional Displays/Philips-Professional-Displays-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Philips/Professional Displays/Philips-Professional-Displays.cogdriver",
+      "screenshotPath": "Drivers/Philips/Professional Displays/Philips-Professional-Displays.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Philips/Professional Displays/Philips-Professional-Displays.png",
+      "brandLogoPath": "Drivers/Philips/Philips.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Philips/Philips.png"
+    },
+    {
       "cogdriverId": "7c1a54cd-0edf-4df7-9868-a30278321a30",
       "brand": "PJLINK",
       "product": "Projector",
@@ -1131,6 +1190,34 @@
       "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/PJ Link/PJ-Link.cogdriver",
       "screenshotPath": "Drivers/Other/PJ Link/PJ-Link.png",
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Other/PJ Link/PJ-Link.png"
+    },
+    {
+      "cogdriverId": "dc138e2b-ec8d-4f0f-90b8-5528674614b1",
+      "brand": "plexusAV",
+      "product": "Encoder-Decoder",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Controls a plexusAV AV-over-IP decoder or encoder over its HTTPS API: video and audio input selection, with model, state, IP and firmware readouts.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/plexusAV/Encoder-Decoder/plexusAV-Encoder-Decoder.cogdriver",
+      "infoPath": "Drivers/plexusAV/Encoder-Decoder/plexusAV-Encoder-Decoder-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/plexusAV/Encoder-Decoder/plexusAV-Encoder-Decoder.cogdriver",
+      "screenshotPath": "Drivers/plexusAV/Encoder-Decoder/plexusAV-Encoder-Decoder.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/plexusAV/Encoder-Decoder/plexusAV-Encoder-Decoder.png",
+      "brandLogoPath": "Drivers/plexusAV/plexusAV.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/plexusAV/plexusAV.png"
     },
     {
       "cogdriverId": "dd56c70f-5aad-4d86-b913-9d2cacf714aa",
@@ -1487,6 +1574,35 @@
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Shure/Shure.png"
     },
     {
+      "cogdriverId": "0ad446c5-1ac2-43a3-b805-5c073d8b5413",
+      "brand": "Sonifex",
+      "product": "AVN-GPIO",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Port modes, input states, output control and relay state for the Sonifex AVN-GPIO GPIO-to-network interface, over its UDP control port, with logic pins for each of its 10 ports.",
+      "category": "I/O",
+      "tested": "hardware",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Sonifex/AVN-GPIO/Sonifex-AVN-GPIO.cogdriver",
+      "infoPath": "Drivers/Sonifex/AVN-GPIO/Sonifex-AVN-GPIO-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sonifex/AVN-GPIO/Sonifex-AVN-GPIO.cogdriver",
+      "productUrl": "https://www.sonifex.co.uk/avn/avn-gpiob.shtml",
+      "screenshotPath": "Drivers/Sonifex/AVN-GPIO/Sonifex-AVN-GPIO.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sonifex/AVN-GPIO/Sonifex-AVN-GPIO.png",
+      "brandLogoPath": "Drivers/Sonifex/Sonifex.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Sonifex/Sonifex.png"
+    },
+    {
       "cogdriverId": "a602e386-c9a5-4b31-88fc-45f4da3dad71",
       "brand": "Soundtrack Your Brand",
       "product": "Sound Zone",
@@ -1581,6 +1697,34 @@
       "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Synaccess/NP-05B/Synaccess-NP-05B.png",
       "brandLogoPath": "Drivers/Synaccess/Synaccess.png",
       "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Synaccess/Synaccess.png"
+    },
+    {
+      "cogdriverId": "7a42e7f0-1e21-41ed-a688-63d8d7ba28ca",
+      "brand": "Vioso",
+      "product": "Exaplay",
+      "version": "1.0.0",
+      "minVersion": "1.1.1",
+      "description": "Play, stop and pause, composition and cue selection, volume and playback status for the VIOSO Exaplay media server, over its TCP remote control.",
+      "category": "Video",
+      "tested": "untested",
+      "author": "symetrix",
+      "otherSupportedProducts": [],
+      "releaseNotes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "notes": [
+            "Initial release."
+          ]
+        }
+      ],
+      "path": "Drivers/Vioso/Exaplay/Vioso-Exaplay.cogdriver",
+      "infoPath": "Drivers/Vioso/Exaplay/Vioso-Exaplay-Info.json",
+      "downloadUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Vioso/Exaplay/Vioso-Exaplay.cogdriver",
+      "screenshotPath": "Drivers/Vioso/Exaplay/Vioso-Exaplay.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Vioso/Exaplay/Vioso-Exaplay.png",
+      "brandLogoPath": "Drivers/Vioso/Vioso.png",
+      "brandLogoUrl": "https://raw.githubusercontent.com/symetrix-audio/cognio-drivers-public/main/Drivers/Vioso/Vioso.png"
     },
     {
       "cogdriverId": "4cf40b78-a317-4e3c-a728-f7ee33b34150",

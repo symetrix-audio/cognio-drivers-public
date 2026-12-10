@@ -1,0 +1,20 @@
+{
+  "brand": "plexusAV",
+  "product": "Encoder-Decoder",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Controls a plexusAV AV-over-IP decoder or encoder over its HTTPS API: video and audio input selection, with model, state, IP and firmware readouts.",
+  "category": "Video",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

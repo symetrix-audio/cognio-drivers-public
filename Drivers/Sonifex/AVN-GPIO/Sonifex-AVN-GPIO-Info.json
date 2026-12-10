@@ -1,0 +1,20 @@
+{
+  "brand": "Sonifex",
+  "product": "AVN-GPIO",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Port modes, input states, output control and relay state for the Sonifex AVN-GPIO GPIO-to-network interface, over its UDP control port, with logic pins for each of its 10 ports.",
+  "category": "I/O",
+  "author": "symetrix",
+  "productUrl": "https://www.sonifex.co.uk/avn/avn-gpiob.shtml",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "Vioso",
+  "product": "Exaplay",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Play, stop and pause, composition and cue selection, volume and playback status for the VIOSO Exaplay media server, over its TCP remote control.",
+  "category": "Video",
+  "author": "symetrix",
+  "productUrl": "",
+  "otherSupportedProducts": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}

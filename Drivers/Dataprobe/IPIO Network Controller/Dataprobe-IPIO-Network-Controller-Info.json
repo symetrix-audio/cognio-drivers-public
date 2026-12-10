@@ -1,0 +1,20 @@
+{
+  "brand": "Dataprobe",
+  "product": "IPIO Network Controller",
+  "version": "1.0.0",
+  "minVersion": "1.1.1",
+  "description": "Relay control and input status for the Dataprobe iPIO-8 and iPIO-16 network I/O controllers (8 or 16 inputs and relays, picked with Model) over the DxP protocol, with logic pins for each input and relay.",
+  "category": "I/O",
+  "author": "symetrix",
+  "productUrl": "https://www.dataprobe.com/products/gpio-managers",
+  "otherSupportedProducts": ["iPIO-16"],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "notes": [
+        "Initial release."
+      ]
+    }
+  ]
+}
